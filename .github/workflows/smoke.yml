@@ -16,10 +16,10 @@ permissions:
 
 jobs:
   smoke:
-    # The locked Playwright release ships Chromium for Ubuntu 24.04.
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     timeout-minutes: 8
     env:
+      PLAYWRIGHT_CHROME_CHANNEL: chrome
       SMOKE_URL: ${{ inputs.url || 'https://procurement-negotiation-lab.vercel.app/' }}
     steps:
       - uses: actions/checkout@v7
@@ -28,7 +28,8 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npx playwright install --with-deps chromium
+      - name: Verify hosted Chrome
+        run: google-chrome --version
       - name: Run smoke
         id: browser_tests
         run: npm run smoke --workspace=@lab/web -- --reporter=github

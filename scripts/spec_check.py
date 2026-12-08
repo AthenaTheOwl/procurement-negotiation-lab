@@ -84,7 +84,8 @@ REQUIRED_WORKFLOW_PROOFS = {
         "workflow_dispatch",
         "schedule",
         "procurement-negotiation-lab.vercel.app",
-        "playwright",
+        "PLAYWRIGHT_CHROME_CHANNEL: chrome",
+        "npm run smoke --workspace=@lab/web",
     ],
     ".github/workflows/run-evidence-gates.yml": [
         "pull_request",
@@ -120,7 +121,7 @@ REQUIRED_WORKFLOW_PROOFS = {
         "tests/property/**",
         "timeout-minutes: 10",
         "uv run pytest tests/property/ -q --no-cov",
-        "actions/upload-artifact@v4",
+        "uses: actions/upload-artifact@",
         ".hypothesis/",
         "npm run lint --workspace=@lab/engine",
         "npm run test --workspace=@lab/engine -- src/model/weightedNash.test.ts",

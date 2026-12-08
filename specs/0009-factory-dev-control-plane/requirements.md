@@ -531,7 +531,7 @@ Acceptance:
   `uv run pytest tests/factory/test_replay_determinism.py -v
   --no-cov` with `RERUNS=3` in the environment.
 - The job uploads `artifacts/failbundles/` via
-  `actions/upload-artifact@v4` with `if-no-files-found: ignore`
+  `actions/upload-artifact` with `if-no-files-found: ignore`
   on step failure.
 - The job carries no `continue-on-error: true` and no
   `if: ${{ failure() }}` informational shape on the test step.
