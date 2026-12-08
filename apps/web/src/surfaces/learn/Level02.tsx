@@ -21,6 +21,7 @@ import { PredictReveal } from "../../primitives/PredictReveal";
 import { QuantityKnob } from "../../primitives/QuantityKnob";
 import { SurplusBar } from "../../primitives/SurplusBar";
 import { TOTAL_LEVELS, type LearnProgress } from "../../state/learnProgress";
+import { MinimumVolumeCase } from "./MinimumVolumeCase";
 
 const TOLERANCE = 25;
 const MIN_DRAG_MS = 5_000;
@@ -214,6 +215,7 @@ export function Level02({
           disabled={!hasMoved}
           testId="level2-reveal"
         />
+        <MinimumVolumeCase />
       </div>
     </LevelShell>
   );

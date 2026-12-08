@@ -108,3 +108,6 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/procurement_lab", "src/procurement_mechanism_sdk"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"scenarios" = "procurement_mechanism_sdk/scenarios"

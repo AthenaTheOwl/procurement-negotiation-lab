@@ -17,6 +17,7 @@ from pathlib import Path
 import pytest
 
 from procurement_lab.engine.schemas import Scenario
+from procurement_lab.engine.utility import build_ledger
 from procurement_mechanism_sdk.scenario_loader import (
     iter_scenario_paths,
     load_all_scenarios,
@@ -52,17 +53,27 @@ def test_scenario_ids_are_unique(scenarios: dict[str, Scenario]) -> None:
 
 
 def test_scenarios_directory_has_canonical_set(scenarios: dict[str, Scenario]) -> None:
-    """The five canonical scenarios named in scenarios/README.md must exist."""
+    """The canonical scenarios named in scenarios/README.md must exist."""
     expected = {
         "substrate-baseline",
         "customer-concentration-risk",
         "three-bidder-supply",
         "multi-period-commitment",
         "packaging-bottleneck",
+        "minimum-volume",
     }
     assert expected.issubset(set(scenarios)), (
         f"missing canonical scenarios: {expected - set(scenarios)}"
     )
+
+
+def test_default_sdk_catalog_runs_web_minimum_volume_case() -> None:
+    scenario = load_all_scenarios()["minimum-volume"]
+    for quantity, expected in [(300.0, (13250, 7750, 21000)), (350.0, (12250, 6850, 19100))]:
+        ledger = build_ledger(scenario, {party.id: [quantity] for party in scenario.participants})
+        assert ledger.feasible
+        assert (ledger.local["buyer-northstar"], ledger.local["supplier-cinder"],
+                ledger.global_utility) == expected
 
 
 def test_every_scenario_has_at_least_one_buyer(scenarios: dict[str, Scenario]) -> None:

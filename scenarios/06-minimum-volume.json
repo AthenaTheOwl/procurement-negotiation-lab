@@ -1,0 +1,30 @@
+{
+  "id": "minimum-volume",
+  "title": "Buy the extra fifty or pay the shortfall",
+  "currency": "USD",
+  "n_periods": 1,
+  "risk_score": 0,
+  "evidence_ids": ["arm-6k-2026-11-04-subsequent-events"],
+  "products": [
+    {"id": "substrate", "name": "Substrate", "demand_mean": 300, "demand_std": 0, "unit_value": 100}
+  ],
+  "capacity": {"substrate": 800},
+  "participants": [
+    {
+      "id": "buyer-northstar",
+      "name": "Northstar Substrates",
+      "role": "buyer",
+      "outside_option": 0,
+      "utility_formula": "unit_value * min(q, demand) - unit_price * q - shortage_cost * max(demand - q, 0) - holding_cost * max(q - demand, 0) - fee * max(minimum - q, 0)",
+      "parameters": {"unit_price": 50, "shortage_cost": 80, "holding_cost": 5, "minimum": 350, "fee": 35}
+    },
+    {
+      "id": "supplier-cinder",
+      "name": "Cinder Lithography Services",
+      "role": "supplier",
+      "outside_option": 0,
+      "utility_formula": "(unit_price - production_cost) * q - holding_cost * max(q - demand, 0) - stockout_cost * max(demand - q, 0) + fee * max(minimum - q, 0)",
+      "parameters": {"unit_price": 50, "production_cost": 30, "holding_cost": 3, "stockout_cost": 6, "minimum": 350, "fee": 35}
+    }
+  ]
+}

@@ -406,6 +406,7 @@ export {
   TRANSFER_METHODS,
   evaluateTransferPricing,
 } from "./learn/transferPricing";
+export { compareMinimumVolume } from "./learn/minimumVolume";
 export type {
   TransferComponent,
   TransferMethod,

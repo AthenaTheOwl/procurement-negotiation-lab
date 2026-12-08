@@ -15,6 +15,24 @@ test.describe("procurement-negotiation-lab smoke", () => {
     await expect(page.getByTestId("home-sandbox-link")).toBeVisible();
   });
 
+  test("a first-time buyer reaches the minimum-volume decision through Learn", async ({ page }) => {
+    await page.goto("/");
+    await page.getByTestId("home-start-cta").click();
+    await page.getByTestId("settle-button").click();
+    await page.getByTestId("level-continue").click();
+    await page.getByText("Buy the extra 50 units or pay the shortfall?").click();
+    await expect(page.getByText("Ordering 300 earns the buyer $1,000 more.")).toBeVisible();
+    await page.getByLabel("Fee per unit below the minimum").selectOption("55");
+    await expect(page.getByText("Either order gives the buyer the same payoff.")).toBeVisible();
+    await page.getByLabel("Fee per unit below the minimum").selectOption("65");
+    await expect(page.getByText("Ordering 350 earns the buyer $500 more.")).toBeVisible();
+    const demand = page.getByRole("row", { name: /300 units/ });
+    await expect(demand.getByRole("cell", { name: "$21,000" })).toBeVisible();
+    await expect(page.getByRole("link", { name: /Arm’s filing/ })).toHaveAttribute(
+      "href", "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000142/R23.htm",
+    );
+  });
+
   test("lab arena renders preset grid + view picker", async ({ page }) => {
     await openClassicLabArena(page);
     await expect(page.getByTestId("view-picker")).toBeVisible();

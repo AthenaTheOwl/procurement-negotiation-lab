@@ -18,6 +18,19 @@ function setup(overrides: { onComplete?: () => void } = {}) {
 }
 
 describe("Level02", () => {
+  it("shows how the minimum-volume fee changes the buyer's order", () => {
+    setup();
+    fireEvent.click(screen.getByText("Buy the extra 50 units or pay the shortfall?"));
+    const fee = screen.getByLabelText(/Fee per unit below the minimum/);
+    expect(screen.getByText("Ordering 300 earns the buyer $1,000 more.")).toBeTruthy();
+    fireEvent.change(fee, { target: { value: "55" } });
+    expect(screen.getByText("Either order gives the buyer the same payoff.")).toBeTruthy();
+    fireEvent.change(fee, { target: { value: "65" } });
+    expect(screen.getByText("Ordering 350 earns the buyer $500 more.")).toBeTruthy();
+    expect(screen.getByText("$3,250")).toBeTruthy();
+    expect((screen.getByTestId("level-continue") as HTMLButtonElement).disabled).toBe(true);
+  });
+
   it("renders the title and knob", () => {
     setup();
     expect(screen.getByText(/Close the gap/i)).toBeTruthy();

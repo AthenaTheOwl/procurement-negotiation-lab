@@ -12,6 +12,8 @@ This is an independent public demo built against the open-source [amzn/FloPro](h
 
 ## Try it
 
+In Level 2, open **Buy the extra 50 units or pay the shortfall?** The buyer needs 300 substrates and has committed to 350. A $35 shortfall fee makes it cheaper to pay for the 50 missing units. At $65 the buyer takes all 350, even though the extra production and holding costs leave the two parties $1,900 worse off. Try $55 to find the point where the buyer breaks even. All quantities and fees are synthetic. On a first visit, choose **Start playing**, settle the first order, and continue to Level 2. [Play the lab](https://procurement-negotiation-lab.vercel.app/)
+
 The reusable mechanism logic ships as `procurement_mechanism_sdk`, importable without touching the web app. The standalone demo runs three mechanisms on one substrate-crunch scenario and prints the result:
 
 ```powershell
