@@ -287,8 +287,11 @@ def test_replay_detects_divergence_when_task_mutated(  # type: ignore[no-untyped
     run["inputs"] = [{"kind": "task", "ref": str(mutated_task)}]
     _stage_fixture(event_dir, record_dir, run, events)
 
-    exit_code = module.main(["--run-id", run["id"]])
+    scratch = tmp_path / "scratch"
+    exit_code = module.main(["--run-id", run["id"], "--scratch-dir", str(scratch)])
     assert exit_code == 1
+    assert (scratch / "handoffs" / "mutated-replay.md").is_file()
+    assert (scratch / "factory-artifacts" / "mutated-replay" / "0-plan.txt").is_file()
 
     # The replay event records the divergence.
     replay_ledger = sorted(event_dir.glob(f"replay-{run['id']}-*.jsonl"))

@@ -313,36 +313,31 @@ def _extract_recorded_task_path(run: dict[str, Any]) -> str:
 
 
 def _run_factory_dry_run(
-    task_path: str, fresh_event_dir: Path, fresh_record_dir: Path
+    task_path: str, scratch_dir: Path
 ) -> subprocess.CompletedProcess[str]:
-    """Invoke the factory CLI under --dry-run with redirected evidence dirs.
-
-    The fresh ledger and Run record land in tmp directories so the
-    committed evidence under ``ops/event-ledger/`` and ``ops/run-records/``
-    stays clean. The pipeline reads its target dirs from module-level
-    constants in ``scripts.factory.pipeline``; the subprocess overrides
-    them via ``PROCUREMENT_LAB_REPLAY_EVENT_DIR`` and
-    ``PROCUREMENT_LAB_REPLAY_RECORD_DIR`` env vars consumed by a small
-    bootstrap stub.
-    """
-    fresh_event_dir.mkdir(parents=True, exist_ok=True)
-    fresh_record_dir.mkdir(parents=True, exist_ok=True)
+    """Run the recorded factory CLI with its mutable state under scratch_dir."""
+    scratch_dir = scratch_dir.resolve()
     bootstrap = (
         "import os, runpy\n"
+        "from functools import partial\n"
         "from pathlib import Path\n"
         "import scripts.factory.pipeline as p\n"
-        "p.EVENT_LEDGER_DIR = Path(os.environ['PROCUREMENT_LAB_REPLAY_EVENT_DIR'])\n"
-        "p.RUN_RECORDS_DIR = Path(os.environ['PROCUREMENT_LAB_REPLAY_RECORD_DIR'])\n"
+        "scratch = Path(os.environ['PROCUREMENT_LAB_REPLAY_SCRATCH_DIR'])\n"
+        "p.EVENT_LEDGER_DIR = scratch / 'event-ledger'\n"
+        "p.RUN_RECORDS_DIR = scratch / 'run-records'\n"
+        "p.HANDOFFS_DIR = scratch / 'handoffs'\n"
+        "p.FACTORY_DEFECTS_DIR = scratch / 'factory-defects'\n"
+        "artifacts = p.ArtifactStore(scratch / 'factory-artifacts')\n"
+        "p.run_pipeline = partial(p.run_pipeline, artifact_store=artifacts)\n"
         "runpy.run_module('scripts.factory.run', run_name='__main__')\n"
     )
     env = {
         **_os_environ_copy(),
-        "PROCUREMENT_LAB_REPLAY_EVENT_DIR": str(fresh_event_dir),
-        "PROCUREMENT_LAB_REPLAY_RECORD_DIR": str(fresh_record_dir),
+        "PROCUREMENT_LAB_REPLAY_SCRATCH_DIR": str(scratch_dir),
     }
     # Drop --task into a fresh DB so the SQLite state file does not race
     # with concurrent factory invocations.
-    fresh_db = fresh_record_dir.parent / "factory-replay.db"
+    fresh_db = scratch_dir / "factory-replay.db"
     argv = [
         sys.executable,
         "-c",
@@ -847,9 +842,7 @@ def main(argv: list[str] | None = None) -> int:
         scratch_path = Path(scratch_ctx.name)
 
     try:
-        fresh_event_dir = scratch_path / "event-ledger"
-        fresh_record_dir = scratch_path / "run-records"
-        proc = _run_factory_dry_run(task_path, fresh_event_dir, fresh_record_dir)
+        proc = _run_factory_dry_run(task_path, scratch_path)
         if proc.returncode != 0:
             sys.stderr.write(proc.stdout)
             sys.stderr.write(proc.stderr)
@@ -857,7 +850,7 @@ def main(argv: list[str] | None = None) -> int:
                 f"replay_run: factory dry-run exited "
                 f"{proc.returncode}; see stdout/stderr above"
             )
-        fresh_run = _collect_fresh_run(fresh_record_dir)
+        fresh_run = _collect_fresh_run(scratch_path / "run-records")
     finally:
         if scratch_ctx is not None:
             scratch_ctx.cleanup()
