@@ -33,3 +33,6 @@ ops/run-records/.scratch-*
 
 # Replay-determinism failure bundles (written only when the test fails).
 artifacts/failbundles/
+
+# Playwright run state, screenshots and traces.
+/test-results/

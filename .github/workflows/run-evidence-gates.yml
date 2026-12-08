@@ -36,13 +36,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out procurement-negotiation-lab
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: procurement-negotiation-lab
           fetch-depth: 0
 
       - name: Check out trace-to-eval-harness (sibling for packet gates)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: AthenaTheOwl/trace-to-eval-harness
           path: trace-to-eval-harness
@@ -128,12 +128,12 @@ jobs:
     # continue-on-error.
     steps:
       - name: Check out procurement-negotiation-lab
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@v5
+        uses: astral-sh/setup-uv@v7
 
       - name: Sync project (Python 3.11)
         run: uv sync --python 3.11
@@ -148,7 +148,7 @@ jobs:
 
       - name: Upload failure bundle on failure
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: replay-determinism-failbundle
           path: artifacts/failbundles/
@@ -167,10 +167,10 @@ jobs:
     # continue-on-error.
     steps:
       - name: Check out procurement-negotiation-lab
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@v5
+        uses: astral-sh/setup-uv@v7
 
       - name: Sync project (Python 3.11)
         run: uv sync --python 3.11
