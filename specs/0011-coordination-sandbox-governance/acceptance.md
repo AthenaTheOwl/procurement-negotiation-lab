@@ -1,6 +1,6 @@
 # acceptance: coordination sandbox + execution discipline
 
-## Pass A - convergence sandbox
+## Pass A: convergence sandbox
 
 | Check | Verification |
 |---|---|
@@ -9,7 +9,7 @@
 | Fallback menu renders Balanced option | Playwright smoke |
 | Method map includes non-simulated alternatives | `CONVERGENCE_GUIDES` engine test |
 
-## Pass B - transfer pricing sandbox
+## Pass B: transfer pricing sandbox
 
 | Check | Verification |
 |---|---|
@@ -18,7 +18,7 @@
 | Two-part tariff separates unit signal and fixed credit | `transferPricing.test.ts` |
 | Transfer tab renders in Sandbox | Playwright smoke |
 
-## Pass C - mobile route coverage
+## Pass C: mobile route coverage
 
 | Check | Verification |
 |---|---|
@@ -27,7 +27,7 @@
 | Completing Level 10 no longer routes to a blank Level 11 | `App.tsx` registry |
 | Mobile tests still pass | `npm run test --workspace=@lab/mobile -- --runInBand` |
 
-## Pass D - spec and workflow guardrails
+## Pass D: spec and workflow guardrails
 
 | Check | Verification |
 |---|---|
@@ -40,7 +40,7 @@
 | Local verification scripts are present in package.json | `python scripts/spec_check.py` |
 | AGENTS.md lists the required local and production proof commands | `python scripts/spec_check.py` |
 
-## Pass E - full proof gates
+## Pass E: full proof gates
 
 Standard set:
 
@@ -59,7 +59,7 @@ Standard set:
 - `SMOKE_URL=<local-preview> npm run smoke --workspace=@lab/web`
 - after deploy: `SMOKE_URL=https://procurement-negotiation-lab.vercel.app/ npm run smoke --workspace=@lab/web`
 
-## Pass F - control clarity
+## Pass F: control clarity
 
 | Check | Verification |
 |---|---|

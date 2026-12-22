@@ -142,8 +142,8 @@ Acceptance:
 ### R-NASH-009: mechanism selector exposed in SDK
 
 WHEN a developer calls the SDK, THE SYSTEM SHALL let the caller choose
-among bargaining mechanisms — transcript-exposure weighted-Nash, MPC
-weighted-Nash, ADMM, centralized oracle, baseline alternatives —
+among bargaining mechanisms (transcript-exposure weighted-Nash, MPC
+weighted-Nash, ADMM, centralized oracle, baseline alternatives)
 through a stable parameter.
 
 Acceptance:

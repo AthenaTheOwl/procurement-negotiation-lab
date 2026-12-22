@@ -81,12 +81,12 @@ top-to-bottom before starting. Key rules:
 
 ## Scripts
 
-- `scripts/factory/run.py` — pipeline entry point.
-- `scripts/factory/spec_tasks.py` — spec-to-task expansion.
-- `scripts/factory/router.py` — multi-task routing.
-- `scripts/factory/mcp_server.py` — MCP-compatible stdio server.
-- `scripts/spec_check.py` — structural spec + DEC coverage check.
-- `scripts/voice_lint.py` — voice rules for produced markdown.
+- `scripts/factory/run.py`: pipeline entry point.
+- `scripts/factory/spec_tasks.py`: spec-to-task expansion.
+- `scripts/factory/router.py`: multi-task routing.
+- `scripts/factory/mcp_server.py`: MCP-compatible stdio server.
+- `scripts/spec_check.py`: structural spec + DEC coverage check.
+- `scripts/voice_lint.py`: voice rules for produced markdown.
 
 ## Evals
 

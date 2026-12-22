@@ -21,21 +21,21 @@ human-approval checkpoint when a change is ready to merge.
 
 ## Inputs
 
-- `change_request` (required) — signal naming what wants to change.
+- `change_request` (required): signal naming what wants to change.
   May be a spec delta proposal, a factory task YAML, a backlog item,
   or a dream candidate.
-- `spec_ledger` (optional) — pointer to the owning
+- `spec_ledger` (optional): pointer to the owning
   `specs/NNNN-*/` directory.
-- `factory_artifacts` (optional) — recent factory pipeline artifacts
+- `factory_artifacts` (optional): recent factory pipeline artifacts
   under `ops/factory-artifacts/` that inform routing.
 
 ## Outputs
 
-- `run_plan` — a plan artifact naming the sequence of roles the run
+- `run_plan`: a plan artifact naming the sequence of roles the run
   will visit. Written to `ops/factory-artifacts/<task-id>/0-plan.txt`
   when the run uses the factory, or to a short markdown note when the
   run does not.
-- `handoff_signal` — a trace event appended to
+- `handoff_signal`: a trace event appended to
   `ops/event-log/YYYY-MM-DD.jsonl` naming the next role and the
   artifact it should consume.
 

@@ -77,11 +77,11 @@ and invokes `maestro test` against the flow set.
 
 ## alternatives
 
-- Detox — couples the test driver to RN version churn and the
+- Detox: couples the test driver to RN version churn and the
   Xcode/macOS toolchain via a grey-box test bridge.
-- Appium — needs a WebDriver server, capability JSON, and per-platform
+- Appium: needs a WebDriver server, capability JSON, and per-platform
   drivers; setup cost dwarfs the value for a seven-flow suite.
-- Hand-rolled Jest plus a UI automator — blurs the Tier 0 / Tier 2 line
+- Hand-rolled Jest plus a UI automator: blurs the Tier 0 / Tier 2 line
   that R-MOBREL-002 names.
 
 ## rationale
@@ -94,12 +94,12 @@ from RN version churn and the Xcode/macOS toolchain.
 
 ## evidence
 
-- `specs/0012-mobile-release-and-agentic-sdlc/requirements.md` —
+- `specs/0012-mobile-release-and-agentic-sdlc/requirements.md`:
   R-MOBREL-002 acceptance text.
-- `apps/mobile/.maestro/README.md` — tier mapping and testID
+- `apps/mobile/.maestro/README.md`: tier mapping and testID
   conventions.
-- `apps/mobile/.maestro/level-1-walkthrough.yaml` — the worked flow.
-- `.github/workflows/mobile-e2e.yml` — the CI invocation path.
+- `apps/mobile/.maestro/level-1-walkthrough.yaml`: the worked flow.
+- `.github/workflows/mobile-e2e.yml`: the CI invocation path.
 
 ## rollback
 

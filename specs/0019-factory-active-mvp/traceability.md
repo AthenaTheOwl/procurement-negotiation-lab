@@ -1,4 +1,4 @@
-# Spec 0019 - Traceability
+# Spec 0019: Traceability
 
 | Requirement | DEC | Implementation | Tests | Lane | Status |
 |---|---|---|---|---|---|

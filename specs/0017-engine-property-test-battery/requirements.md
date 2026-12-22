@@ -5,9 +5,9 @@
 Spec 0017 stands up the property-based test layer the bargaining
 engine currently lacks. Existing tests (`test_algorithms.py`,
 `test_algorithm_baselines.py`) are point checks against hand-picked
-scenarios. The math claims the lab makes — individual rationality,
+scenarios. The math claims the lab makes (individual rationality,
 determinism, monotonicity, budget-balance, Pareto efficiency, leakage
-bounds, infeasibility handling, numerical stability — need invariant
+bounds, infeasibility handling, numerical stability) need invariant
 tests that hold across the input distribution, not against three
 golden scenarios.
 

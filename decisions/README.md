@@ -13,13 +13,13 @@ matching the cross-repo `decision.schema.json` contract from
 
 The body holds five sections in this order:
 
-1. `## decision` — one or two sentences naming what was chosen.
-2. `## alternatives` — other paths considered, each with a label
+1. `## decision`: one or two sentences naming what was chosen.
+2. `## alternatives`: other paths considered, each with a label
    and a `rejected_because` reason.
-3. `## rationale` — why the chosen path beats the alternatives.
-4. `## evidence` — pointers to artifacts, runs, benchmarks, or
+3. `## rationale`: why the chosen path beats the alternatives.
+4. `## evidence`: pointers to artifacts, runs, benchmarks, or
    prior decisions consulted.
-5. `## rollback` — concrete steps to undo the decision.
+5. `## rollback`: concrete steps to undo the decision.
 
 ## Filename
 
@@ -49,7 +49,7 @@ the decision was originally taken (or the closest recorded date).
 
 The repo ships exactly one DEC in this pass:
 
-- `DEC-CDCP-001-install-cdcp-governance.md` — the meta-decision to
+- `DEC-CDCP-001-install-cdcp-governance.md`: the meta-decision to
   install the CDCP scaffold.
 
 The 91 pre-CDCP R-* requirements (across specs 0001-0012) are listed

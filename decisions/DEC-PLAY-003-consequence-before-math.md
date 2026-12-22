@@ -77,14 +77,14 @@ bottom.
 
 ## alternatives
 
-- Math first, consequence second — trains the learner to read numbers
+- Math first, consequence second: trains the learner to read numbers
   before they have a story to hang them on; inverts the spec's
   ordering.
-- Math only, no plain-English consequence — works for the lab
+- Math only, no plain-English consequence, which works for the lab
   surface, which serves readers who already speak the language; the
   learn surface cannot adopt the same shape without losing its
   audience.
-- Hide the math entirely — cuts the bridge from story to model the
+- Hide the math entirely: cuts the bridge from story to model the
   spec asks the learn surface to build.
 
 ## rationale
@@ -98,13 +98,13 @@ gets the model in the same screen.
 
 ## evidence
 
-- `specs/0001-polished-simulator/requirements.md` — R-PLAY-003 names
+- `specs/0001-polished-simulator/requirements.md`: R-PLAY-003 names
   consequence-before-math as the reveal contract.
-- `apps/web/src/primitives/LevelShell.tsx` — the reveal slot that
+- `apps/web/src/primitives/LevelShell.tsx`: the reveal slot that
   Level files render into.
-- `apps/web/src/surfaces/learn/Level01.tsx` — the consequence
+- `apps/web/src/surfaces/learn/Level01.tsx`: the consequence
   paragraph at the top of the reveal, math under it.
-- `apps/web/src/primitives/PredictReveal.tsx` — the predict-then-reveal
+- `apps/web/src/primitives/PredictReveal.tsx`: the predict-then-reveal
   helper used by Levels that wrap the reveal in a guess.
 
 ## rollback

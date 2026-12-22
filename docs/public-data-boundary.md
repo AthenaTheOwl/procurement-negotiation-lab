@@ -41,7 +41,7 @@ repo. Fetches are read-only, in-browser, cached in `sessionStorage`.
 - Any path under a private repo (the lab cannot authenticate; the URL would
   404 anyway, but we document the rule for clarity).
 - Any live API that requires a key (EDGAR is rate-limited and the lab does
-  not hit it directly — the supplier-risk-rag-agent repo does its own
+  not hit it directly. The supplier-risk-rag-agent repo does its own
   ingestion).
 - Any URL submitted by the visitor at runtime (no arbitrary fetch). Only
   the URLs above are reachable from the lab.
@@ -64,12 +64,12 @@ column convention. Behavior:
 
 Every scenario carries a `provenance` field with one of:
 
-- `synthetic` — the default; lab presets and hand-authored scenarios.
-- `chip-map` — seeded from the chip-supply-chain-map bridge.
-- `supplier-risk-rag` — risk evidence attached from the supplier-risk
+- `synthetic`: the default; lab presets and hand-authored scenarios.
+- `chip-map`: seeded from the chip-supply-chain-map bridge.
+- `supplier-risk-rag`: risk evidence attached from the supplier-risk
   corpus bridge.
-- `user-imported` — pasted JSON via the scenario import panel.
-- `csv-imported` — pasted CSV via the CSV import panel.
+- `user-imported`: pasted JSON via the scenario import panel.
+- `csv-imported`: pasted CSV via the CSV import panel.
 
 The Lab Arena renders a `ProvenanceBadge` on the scenario card. Run
 reports persist provenance + citations so a shared report can be traced

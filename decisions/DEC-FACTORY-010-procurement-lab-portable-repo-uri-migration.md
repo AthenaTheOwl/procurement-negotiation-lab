@@ -188,7 +188,7 @@ that gap.
   the validator's terminal-event contract for one bug; Option A
   isolates the fix to one helper.
 - Option C (single-pass with post-edit in the regen script):
-  rejected because it does not generalize — a future caller that
+  rejected because it does not generalize. A future caller that
   forgets the post-edit silently regresses to the off-by-one bug.
 - Keep the legacy ``<abs-path>@<sha>`` form: rejected because the
   path component is per-operator and breaks cross-repo packet

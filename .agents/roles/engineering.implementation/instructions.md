@@ -18,20 +18,20 @@ approve its own work and it does not merge.
 
 ## Inputs
 
-- `spec_ledger` (required) — the owning `specs/NNNN-*/`.
-- `design_doc` (required) — `specs/NNNN-*/design.md` naming the
+- `spec_ledger` (required): the owning `specs/NNNN-*/`.
+- `design_doc` (required): `specs/NNNN-*/design.md` naming the
   surface the code lands on.
-- `existing_code` (required) — the surrounding code the patch reads
+- `existing_code` (required): the surrounding code the patch reads
   to keep behavior consistent.
 
 ## Outputs
 
-- `patch` — the diff applied to the worktree. When the factory runs
+- `patch`: the diff applied to the worktree. When the factory runs
   this role, the diff lands in
   `ops/factory-artifacts/<task-id>/<round>-implement-stdout.txt`.
-- `tests` — vitest, pytest, or Maestro coverage that exercises the
+- `tests`: vitest, pytest, or Maestro coverage that exercises the
   new code path; the gate run output lands as a test_report.
-- `decision_memo` — a `decisions/DEC-*.md` file resolving the R-*,
+- `decision_memo`: a `decisions/DEC-*.md` file resolving the R-*,
   matching the cross-repo `decision.schema.json`.
 
 ## Coding rules for this repo
@@ -52,11 +52,11 @@ approve its own work and it does not merge.
 
 ## Required gates
 
-- `spec_check` — DEC coverage and traceability still pass.
-- `voice_lint` — every markdown line exits clean.
-- `validate_decisions` — the new DEC parses against the schema.
-- `npm_test` — vitest suite is green for the touched workspaces.
-- `npm_build` — the web build still produces a dist output.
+- `spec_check`: DEC coverage and traceability still pass.
+- `voice_lint`: every markdown line exits clean.
+- `validate_decisions`: the new DEC parses against the schema.
+- `npm_test`: vitest suite is green for the touched workspaces.
+- `npm_build`: the web build still produces a dist output.
 
 ## Forbidden actions
 

@@ -87,7 +87,7 @@ divergence. Voice-lint relaxed `harness` so cross-repo names like
   as a hard error with an actionable message, but a sample that
   ships without the finalize-helper step would fail loud in
   replay-smoke instead of silently. The hazard is loud, which is
-  good; open design point — should the finalize step run inside
+  good; open design point: should the finalize step run inside
   the pipeline itself instead of as a separate operator step?
 
 ## modes run
@@ -95,14 +95,14 @@ divergence. Voice-lint relaxed `harness` so cross-repo names like
 This Friday pass runs three of the eight modes documented in
 `dreams/README.md`:
 
-1. **memory_consolidation** — one candidate that names the
+1. **memory_consolidation**: one candidate that names the
    two-pass emit as the canonical pattern future agents should
    walk in already loaded.
-2. **architecture_drift_detection** — three candidates: one to
+2. **architecture_drift_detection**: three candidates: one to
    retire the legacy fallback path that no record exercises, one
    to extend the canonical-sample matrix, and one to cross-link
    to athena-site + trace-to-eval-harness.
-3. **adversarial_simulation** — one candidate to chaos-test the
+3. **adversarial_simulation**: one candidate to chaos-test the
    determinism fixture under clock skew + filesystem reorder.
 
 Skipped modes carry "reopen when" preconditions in `meta.yaml`.

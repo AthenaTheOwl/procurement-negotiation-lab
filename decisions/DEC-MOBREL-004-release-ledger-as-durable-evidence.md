@@ -73,10 +73,10 @@ items.
 
 ## alternatives
 
-- GitHub Releases — ties history to a single host and account.
-- CHANGELOG.md only — compresses out the per-tier table and the
+- GitHub Releases: ties history to a single host and account.
+- CHANGELOG.md only: compresses out the per-tier table and the
   proof-link evidence the spec asks for.
-- Chat / Slack history — ephemeral, fails the spec acceptance bullet
+- Chat / Slack history: ephemeral, fails the spec acceptance bullet
   about surviving the chat session.
 
 ## rationale
@@ -90,11 +90,11 @@ with the failing stage and the next remediation recorded.
 
 ## evidence
 
-- `specs/0012-mobile-release-and-agentic-sdlc/requirements.md` —
+- `specs/0012-mobile-release-and-agentic-sdlc/requirements.md`:
   R-MOBREL-004 acceptance text.
-- `ops/releases/README.md` — the ledger contract.
-- `ops/releases/TEMPLATE.md` — the per-entry shape.
-- `ops/releases/001-2026-05-22-spec-0012-tier2-bootstrap.md` — the
+- `ops/releases/README.md`: the ledger contract.
+- `ops/releases/TEMPLATE.md`: the per-entry shape.
+- `ops/releases/001-2026-05-22-spec-0012-tier2-bootstrap.md`: the
   first worked entry, including the recorded Gradle failure.
 
 ## rollback

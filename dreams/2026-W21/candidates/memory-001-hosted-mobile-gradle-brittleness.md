@@ -45,12 +45,12 @@ memory carries the prediction forward.
 ## evidence
 
 - `93d5190 fix mobile prebuild assets and record first e2e failure`
-  — first failure mode: prebuild missing assets.
-- `646d989 record hosted mobile e2e gradle blocker` — second
+  (first failure mode: prebuild missing assets).
+- `646d989 record hosted mobile e2e gradle blocker`: second
   failure mode: `expo-module-gradle-plugin` resolution.
-- `ops/releases/001-2026-05-22-spec-0012-tier2-bootstrap.md` —
+- `ops/releases/001-2026-05-22-spec-0012-tier2-bootstrap.md`:
   records both failures with run URLs.
-- `.github/workflows/mobile-e2e.yml` — the workflow whose Gradle
+- `.github/workflows/mobile-e2e.yml`: the workflow whose Gradle
   step both failures hit.
 
 ## promotion path

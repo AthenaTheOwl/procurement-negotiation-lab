@@ -1,4 +1,4 @@
-# Spec 0019 - factory active-MVP contract
+# Spec 0019: factory active-MVP contract
 
 After the v2-lite pilot and batch-2 work, the factory can ship repos, but each
 new repo still needs hand-built smoke gates, artifact expectations, and product

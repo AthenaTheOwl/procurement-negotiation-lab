@@ -55,16 +55,16 @@ silent.
 ## evidence
 
 - `decisions/DEC-FACTORY-002-spec-tasks-expanded-into-review-gated-yaml.md`
-  — names plan/diff checkpoints as the default for generated tasks.
+  (names plan/diff checkpoints as the default for generated tasks).
 - `decisions/DEC-FACTORY-003-bounded-dual-review-conservative-aggregation.md`
-  — names the per-reviewer `review.done` event as the aggregation
+  which names the per-reviewer `review.done` event as the aggregation
   input.
-- `scripts/factory/pipeline.py` — `run_pipeline`'s checkpoint
+- `scripts/factory/pipeline.py`: `run_pipeline`'s checkpoint
   branches (`plan_review`, `diff_review`, `pre_pr`) and
   `reject_task`.
-- `scripts/factory/task.py` — `VALID_CHECKPOINTS` and the
+- `scripts/factory/task.py`: `VALID_CHECKPOINTS` and the
   checkpoint loader path.
-- `7500aa7` — the W21 commit that landed the DECs the test would pin.
+- `7500aa7`: the W21 commit that landed the DECs the test would pin.
 
 ## promotion path
 

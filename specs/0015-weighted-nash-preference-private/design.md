@@ -23,8 +23,8 @@ same parameter consumed by the TS engine mirror for parity (R-PROP-
 011). Tie-breaking is lexicographic on party index to guarantee
 determinism (R-PROP-003).
 
-Infeasibility — every candidate violates some BATNA, capacity, or
-dealbreaker — returns a structured `MechanismFailure` with reason
+Infeasibility (every candidate violates some BATNA, capacity, or
+dealbreaker) returns a structured `MechanismFailure` with reason
 `infeasible_no_feasible_allocation` (R-PROP-009).
 
 ## Algorithm: transcript-exposure iterative protocol

@@ -221,9 +221,9 @@ codes, mechanism identifiers) are pinned in a single
 ``WEIGHTED_NASH_PARAMS`` block and mirrored to
 ``packages/engine/src/weighted_nash_params.json`` for the TS engine.
 
-The transcript-exposure protocol's disclosure contract — what is
+The transcript-exposure protocol's disclosure contract (what is
 transmitted, what is not, how exposure is measured, what the
-TranscriptExposureReport schema looks like — is in the sibling DEC-NASH-002.
+TranscriptExposureReport schema looks like) is in the sibling DEC-NASH-002.
 
 ## coverage
 

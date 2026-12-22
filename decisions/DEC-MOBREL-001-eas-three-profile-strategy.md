@@ -75,11 +75,11 @@ IPA).
 
 ## alternatives
 
-- Single shared profile — collapses three audiences into one binary
+- Single shared profile: collapses three audiences into one binary
   surface and makes release blame impossible.
-- Two profiles (dev and release) — forces internal testers and store
+- Two profiles (dev and release): forces internal testers and store
   reviewers onto the same binary.
-- Four profiles split per platform — duplicates shared config that
+- Four profiles split per platform: duplicates shared config that
   already lives at the profile root.
 
 ## rationale
@@ -92,10 +92,10 @@ only on production so internal builds do not eat store build numbers.
 
 ## evidence
 
-- `specs/0012-mobile-release-and-agentic-sdlc/requirements.md` —
+- `specs/0012-mobile-release-and-agentic-sdlc/requirements.md`:
   R-MOBREL-001 acceptance text.
-- `apps/mobile/eas.json` — the live profile set.
-- `ops/releases/001-2026-05-22-spec-0012-tier2-bootstrap.md` — the
+- `apps/mobile/eas.json`: the live profile set.
+- `ops/releases/001-2026-05-22-spec-0012-tier2-bootstrap.md`: the
   ledger entry that records the profile set as shipped.
 
 ## rollback

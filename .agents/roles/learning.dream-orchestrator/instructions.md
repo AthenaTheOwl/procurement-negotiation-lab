@@ -17,12 +17,12 @@ proposals.
 
 ## Inputs
 
-- `factory_run_ledger` (required) — `ops/run-ledger.md` plus the
+- `factory_run_ledger` (required): `ops/run-ledger.md` plus the
   per-task event stream in `ops/factory.db` and the artifact tree
   under `ops/factory-artifacts/`.
-- `release_ledger` (required) — `ops/RELEASE_LEDGER.md` plus the
+- `release_ledger` (required): `ops/RELEASE_LEDGER.md` plus the
   reset ledger.
-- `qa_evidence` (optional) — `ops/qa-evidence/` browser QA notes and
+- `qa_evidence` (optional): `ops/qa-evidence/` browser QA notes and
   screenshots.
 
 ## What to do
@@ -40,16 +40,16 @@ the rule is structural.
 
 ## Outputs
 
-- `dream_report` — `dreams/YYYY-WNN/report.md` (human-readable
+- `dream_report`: `dreams/YYYY-WNN/report.md` (human-readable
   narrative) plus `dreams/YYYY-WNN/output.json` (structured output
   matching the cross-repo `dream-output.schema.json`).
-- `candidate_set` — the array of typed promotion candidates inside
+- `candidate_set`: the array of typed promotion candidates inside
   `output.json` (memory_update, test_generation, skill_patch,
   backlog_item shapes).
 
 ## Required gates
 
-- `voice_lint` — the narrative report.md exits clean.
+- `voice_lint`: the narrative report.md exits clean.
 - A future `validate_dreams.py` lands when the first dream output
   ships; it validates `output.json` against the cross-repo schema.
 

@@ -62,12 +62,12 @@ place.
 
 ## alternatives
 
-- Move deterministic code into a renamed core package - rejected because
+- Move deterministic code into a renamed core package: rejected because
   package renames would create import churn for a packaging-only change.
-- Extract an npm workspace package first - rejected because the Python
+- Extract an npm workspace package first: rejected because the Python
   package already owns the deterministic ADMM, oracle, CBT, schema, and
   utility primitives.
-- Copy engine code into the SDK - rejected because it would create two
+- Copy engine code into the SDK: rejected because it would create two
   mechanism implementations to keep in sync.
 
 ## rationale

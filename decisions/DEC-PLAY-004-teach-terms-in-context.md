@@ -76,12 +76,12 @@ that single source instead of restating definitions.
 
 ## alternatives
 
-- Standalone glossary index page — parks definitions away from where
+- Standalone glossary index page: parks definitions away from where
   the learner meets them and forces a round trip away from the
   Level.
-- Separate glossary page linked from the nav bar — still interrupts
+- Separate glossary page linked from the nav bar: still interrupts
   the Level; the spec asks for definitions at point of use.
-- No glossary at all — drops a contract the spec names and assumes
+- No glossary at all: drops a contract the spec names and assumes
   the audience the simulator is built to teach.
 
 ## rationale
@@ -94,14 +94,14 @@ everywhere at once and no surface drifts from the shared text.
 
 ## evidence
 
-- `specs/0001-polished-simulator/requirements.md` — R-PLAY-004 names
+- `specs/0001-polished-simulator/requirements.md`: R-PLAY-004 names
   the seven terms that MUST carry definitions at point of use.
-- `packages/engine/src/data/glossary.ts` — the shared definition map
+- `packages/engine/src/data/glossary.ts`: the shared definition map
   and the `termOrder` reading order.
-- `apps/web/src/surfaces/sandbox/SandboxApp.tsx` — the inline
+- `apps/web/src/surfaces/sandbox/SandboxApp.tsx`: the inline
   `ExplainedMetric help={glossary[term]}` reads and the
   `glossary[term]` lookups in the explainer panels.
-- `apps/web/src/primitives/LevelShell.tsx` — the intro card slot the
+- `apps/web/src/primitives/LevelShell.tsx`: the intro card slot the
   Level files render their definitions into.
 
 ## rollback

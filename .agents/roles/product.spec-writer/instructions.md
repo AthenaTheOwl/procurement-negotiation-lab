@@ -18,16 +18,16 @@ and matched by an entry in the traceability table.
 
 ## Inputs
 
-- `change_intent` (required) — short description of what wants to
+- `change_intent` (required): short description of what wants to
   ship. Source may be a backlog item, a dream candidate, or a
   human-filed request.
-- `prior_spec` (optional) — pointer to a related spec ledger when the
+- `prior_spec` (optional): pointer to a related spec ledger when the
   change extends prior work (most pre-CDCP requirements have one).
 
 ## Outputs
 
-- `spec_ledger` — the six-file ledger under `specs/NNNN-<slug>/`.
-- `traceability_table` — the `traceability.md` table that names every
+- `spec_ledger`: the six-file ledger under `specs/NNNN-<slug>/`.
+- `traceability_table`: the `traceability.md` table that names every
   R-* defined in `requirements.md` and points at the design surface
   plus the planned proof.
 
@@ -41,10 +41,10 @@ not fit.
 
 ## Required gates
 
-- `spec_check` — every required file present, every R-* in the
+- `spec_check`: every required file present, every R-* in the
   traceability table, no duplicate IDs, no missing acceptance gates,
   every R-* either covered by a DEC or in the allowlist.
-- `voice_lint` — every markdown line under the documented globs
+- `voice_lint`: every markdown line under the documented globs
   exits clean.
 
 ## Forbidden actions

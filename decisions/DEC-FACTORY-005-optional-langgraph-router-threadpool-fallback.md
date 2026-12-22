@@ -77,11 +77,11 @@ MCP SDK live behind the optional `factory` install extra.
 
 ## alternatives
 
-- Require LangGraph on every install — adds weight a fresh checkout
+- Require LangGraph on every install: adds weight a fresh checkout
   does not need to load a task or run the pipeline.
-- Use Celery, Temporal, or a managed orchestrator — wrong blast
+- Use Celery, Temporal, or a managed orchestrator: wrong blast
   radius for a local dev runtime.
-- Roll a hand-written asyncio event loop — adds a second concurrency
+- Roll a hand-written asyncio event loop, which adds a second concurrency
   model on top of the thread pool that already fits the workload.
 
 ## rationale
@@ -95,11 +95,11 @@ label in the result makes it obvious in logs which path executed.
 
 ## evidence
 
-- `specs/0009-factory-dev-control-plane/requirements.md` — R-FACTORY-005
+- `specs/0009-factory-dev-control-plane/requirements.md`: R-FACTORY-005
   acceptance bullets.
-- `scripts/factory/router.py` — `route_tasks`, `langgraph_available`,
+- `scripts/factory/router.py`: `route_tasks`, `langgraph_available`,
   `_route_tasks_threadpool`, and `_route_tasks_langgraph`.
-- `scripts/factory/mcp_server.py` — the `factory_run_many_dry` tool
+- `scripts/factory/mcp_server.py`: the `factory_run_many_dry` tool
   that calls `route_tasks` with `dry_run=True`.
 
 ## rollback

@@ -1,4 +1,4 @@
-# Spec 0012 - status snapshot
+# Spec 0012: status snapshot
 
 Snapshot, not a substitute for `requirements.md` + `traceability.md`. Update
 this table whenever a requirement flips state. PARTIAL stays PARTIAL until
@@ -28,7 +28,7 @@ every acceptance bullet ships.
 |---|---|---|
 | R-AIBRIEF-001 | COVERED | Separate repo is live at `https://github.com/AthenaTheOwl/ai-field-brief` with spec ledger, source contracts, eval contracts, Phase 1 foundation, and a deployed public brief reader. |
 
-## Next pass - proposed slice
+## Next pass: proposed slice
 
 1. Fix hosted Gradle resolution for `expo-module-gradle-plugin` so
    `mobile-e2e.yml` reaches APK build and Maestro.

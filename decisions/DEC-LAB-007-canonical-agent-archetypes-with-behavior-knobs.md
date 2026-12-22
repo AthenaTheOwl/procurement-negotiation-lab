@@ -71,17 +71,17 @@ in `packages/engine/src/data/agents.ts`: JIT planner (JIT buyer),
 launch-protection buyer, truthful CPP responder, capacity-guard
 supplier, relationship supplier, and hard bargainer. Each archetype
 exposes its `objective`, its `privateInfo`, and its `strategy`. Five
-behavior knobs - urgency, supplier flexibility, truthfulness, privacy
-preference, and risk aversion - sit beside the picker and let the
+behavior knobs (urgency, supplier flexibility, truthfulness, privacy
+preference, and risk aversion) sit beside the picker and let the
 visitor tune any archetype without writing a new one.
 
 ## alternatives
 
-- Free-form agent authoring — handled by the Sandbox surface; the
+- Free-form agent authoring: handled by the Sandbox surface; the
   lab is the comparison surface.
-- A single generic buyer / generic supplier archetype — collapses
+- A single generic buyer / generic supplier archetype: collapses
   the strategy axes the spec cares about into a knob preset.
-- Arbitrary agent count with no canonical set — breaks
+- Arbitrary agent count with no canonical set, which breaks
   cross-run comparability.
 
 ## rationale
@@ -95,14 +95,14 @@ use.
 
 ## evidence
 
-- `specs/0002-lab-authoring-workbench/requirements.md` — R-LAB-007
+- `specs/0002-lab-authoring-workbench/requirements.md`: R-LAB-007
   acceptance bullets (six archetypes, three exposed properties, five
   knobs).
-- `packages/engine/src/data/agents.ts` — archetype definitions with
+- `packages/engine/src/data/agents.ts`: archetype definitions with
   `objective`, `privateInfo`, `strategy`, and the five-knob block.
-- `packages/engine/src/data/strategies.ts` — strategy text the lab
+- `packages/engine/src/data/strategies.ts`: strategy text the lab
   reads aloud.
-- `packages/engine/src/model/simulation.ts` — the engine consumers
+- `packages/engine/src/model/simulation.ts`: the engine consumers
   for the five knobs.
 
 ## rollback

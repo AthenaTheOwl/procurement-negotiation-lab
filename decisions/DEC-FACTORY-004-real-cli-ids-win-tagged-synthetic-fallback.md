@@ -79,11 +79,11 @@ downstream code can rely on the field always being non-null.
 
 ## alternatives
 
-- Always synthesize IDs and ignore CLI output — breaks the join from
+- Always synthesize IDs and ignore CLI output, which breaks the join from
   factory events to the provider's own trace.
-- Require strict JSON-only output from every worker — most real
+- Require strict JSON-only output from every worker: most real
   outputs fail to parse and metadata gets lost.
-- Depend on the provider SDK to surface IDs out of band — couples the
+- Depend on the provider SDK to surface IDs out of band: couples the
   factory to the SDK release cadence.
 
 ## rationale
@@ -98,12 +98,12 @@ the ID into the provider's surface or not.
 
 ## evidence
 
-- `specs/0009-factory-dev-control-plane/requirements.md` — R-FACTORY-004
+- `specs/0009-factory-dev-control-plane/requirements.md`: R-FACTORY-004
   acceptance bullets.
-- `scripts/factory/workers.py` — `_extract_json_ids`,
+- `scripts/factory/workers.py`: `_extract_json_ids`,
   `_extract_json_ids_from_obj`, `_THREAD_RE`, `_RUN_RE`, and the
   tagged-fallback path in `_run_cli`.
-- `scripts/factory/state.py` — the `tasks.last_thread_id` and
+- `scripts/factory/state.py`: the `tasks.last_thread_id` and
   `tasks.last_run_id` columns plus the additive migration that added
   them in 0.2.x.
 

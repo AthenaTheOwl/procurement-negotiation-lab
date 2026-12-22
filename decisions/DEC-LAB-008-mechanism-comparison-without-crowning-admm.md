@@ -77,10 +77,10 @@ first-class rows.
 
 ## alternatives
 
-- ADMM-first comparison with the rest as baselines — pre-supposes the
+- ADMM-first comparison with the rest as baselines: pre-supposes the
   answer the lab is meant to make the visitor work out.
-- Joint utility only — hides the trade-offs the lab teaches.
-- Hide the centralized oracle — removes the upper bound the oracle
+- Joint utility only: hides the trade-offs the lab teaches.
+- Hide the centralized oracle: removes the upper bound the oracle
   gap column needs.
 
 ## rationale
@@ -94,14 +94,14 @@ of an optimization algorithm.
 
 ## evidence
 
-- `specs/0002-lab-authoring-workbench/requirements.md` — R-LAB-008
+- `specs/0002-lab-authoring-workbench/requirements.md`: R-LAB-008
   acceptance bullets (eight mechanisms, eight columns, no crowning,
   mechanism-design as first-class).
-- `packages/engine/src/model/simulation.ts` — the eight `mechanismScore`
+- `packages/engine/src/model/simulation.ts`: the eight `mechanismScore`
   calls and the column computation.
-- `packages/engine/src/model/scenarioCases.test.ts` — cases that show
+- `packages/engine/src/model/scenarioCases.test.ts`: cases that show
   ADMM is not always the best non-oracle row.
-- `docs/algorithms.md` — the algorithm and mechanism reference page.
+- `docs/algorithms.md`: the algorithm and mechanism reference page.
 
 ## rollback
 
