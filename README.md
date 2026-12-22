@@ -1,14 +1,14 @@
 # procurement-negotiation-lab
 
-Two parties agree to a substrate order. The deal is worth $35,000 if they coordinate. One of the standard ways to split the work — averaging everyone's guess until it settles — never settles, and the table walks away with $28,825. The other $6,175 is real, and nobody took it home. This is a sandbox for watching that gap open and close.
+Two parties agree to a substrate order. The deal is worth $35,000 if they coordinate. One of the standard ways to split the work (averaging everyone's guess until it settles) never settles, and the table walks away with $28,825. The other $6,175 is real, and nobody took it home. This is a sandbox for watching that gap open and close.
 
 ## What it does
 
-You play the buyer. Cinder is the simulated supplier. Each round of a long-lead procurement commitment turns one decision into a visible consequence before any math appears on screen — settle now, settle later, hold capacity, reveal a forecast band — and then the lab shows you what that decision cost against a centralized oracle that already knew the answer.
+You play the buyer. Cinder is the simulated supplier. Each round of a long-lead procurement commitment turns one decision into a visible consequence before any math appears on screen (settle now, settle later, hold capacity, reveal a forecast band) and then the lab shows you what that decision cost against a centralized oracle that already knew the answer.
 
-The gap is the instrument. Two locally rational agents will reliably choose a globally worse plan, and the lab puts a dollar figure on how much worse. You can line up a dozen mechanisms — a JIT baseline, the oracle, ADMM-style price-and-residual coordination, menu contracts, alternating best response, plain consensus averaging, three weighted-Nash variants — and see which one closes the distance, without anyone crowning ADMM in advance. Some of them just don't converge. The output says so.
+The gap is the instrument. Two locally rational agents will reliably choose a globally worse plan, and the lab puts a dollar figure on how much worse. You can line up a dozen mechanisms (a JIT baseline, the oracle, ADMM-style price-and-residual coordination, menu contracts, alternating best response, plain consensus averaging, three weighted-Nash variants) and see which one closes the distance, without anyone crowning ADMM in advance. Some of them just don't converge. The output says so.
 
-This is an independent public demo built against the open-source [amzn/FloPro](https://github.com/amzn/FloPro) ADMM implementation. It uses synthetic data only — no purchase orders, no supplier records, no FloPro roadmap.
+This is an independent public demo built against the open-source [amzn/FloPro](https://github.com/amzn/FloPro) ADMM implementation. It uses synthetic data only: no purchase orders, no supplier records, no FloPro roadmap.
 
 ## Try it
 
@@ -80,13 +80,13 @@ Start at Level 1 (`apps/web/src/surfaces/learn/Level01.tsx`): two figures, one s
 
 ## The lab workbench
 
-The lab opens with a "so what" panel — how much value local JIT planning leaves on the table, which non-oracle mechanism performs best, and what full information is worth in the current synthetic setup. From there you can pick presets (substrate crunch, regional shipping asymmetry, multi-vendor shortage), build your own by tuning demand volatility, capacity tightness, lead time, and participant count, choose buyer and supplier strategies (JIT buyer, launch-protection buyer, truthful CPP responder, capacity guard, hard bargainer), and compare every mechanism side by side.
+The lab opens with a "so what" panel: how much value local JIT planning leaves on the table, which non-oracle mechanism performs best, and what full information is worth in the current synthetic setup. From there you can pick presets (substrate crunch, regional shipping asymmetry, multi-vendor shortage), build your own by tuning demand volatility, capacity tightness, lead time, and participant count, choose buyer and supplier strategies (JIT buyer, launch-protection buyer, truthful CPP responder, capacity guard, hard bargainer), and compare every mechanism side by side.
 
 What it teaches, in order: why two locally rational agents pick a bad plan, how large the coordination gap is against an oracle, how ADMM does its local-solve-consensus-prices-residuals loop, when CPP+VCG/CBT or menu contracts beat it, when a dumb baseline is enough, and how cost-benefit transfers split surplus so nobody ends up worse off.
 
 ## How it connects
 
-The repo runs the [Cognitive Delivery Control Plane](https://github.com/AthenaTheOwl/athena-site/blob/main/ops/control-plane.md) operating model — 19 specs with R-PREFIX requirements, 45 decisions under `decisions/`, weekly dream-job retrospectives, and twelve executable gate scripts that fail the build when any record drifts. The factory subsystem under `scripts/factory/` is a durable agent-orchestration runtime (checkpoint interrupts, per-task git worktrees, artifact-as-refs, trace IDs); Spec 0009 and DEC-FACTORY-001..005 document the contract, and [`docs/factory.md`](docs/factory.md) is the adoption guide for other repos.
+The repo runs the [Cognitive Delivery Control Plane](https://github.com/AthenaTheOwl/athena-site/blob/main/ops/control-plane.md) operating model: 19 specs with R-PREFIX requirements, 45 decisions under `decisions/`, weekly dream-job retrospectives, and twelve executable gate scripts that fail the build when any record drifts. The factory subsystem under `scripts/factory/` is a durable agent-orchestration runtime (checkpoint interrupts, per-task git worktrees, artifact-as-refs, trace IDs); Spec 0009 and DEC-FACTORY-001..005 document the contract, and [`docs/factory.md`](docs/factory.md) is the adoption guide for other repos.
 
 A scheduled workflow, `.github/workflows/replay-freshness.yml`, replays the canonical sample twice a month and commits the dated replay record, so the reproducibility claim is re-checked on a fixed schedule instead of when someone remembers.
 

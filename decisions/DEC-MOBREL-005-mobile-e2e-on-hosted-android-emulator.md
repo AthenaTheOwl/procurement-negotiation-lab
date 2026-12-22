@@ -79,11 +79,11 @@ output uploads on failure.
 
 ## alternatives
 
-- BrowserStack — paid plan needed for the parallelism this repo would
+- BrowserStack: paid plan needed for the parallelism this repo would
   draw; hosted emulator costs zero on the public-runner free tier.
-- Self-hosted runner with a persistent emulator — infra to provision,
+- Self-hosted runner with a persistent emulator: infra to provision,
   patch, restart, and secure against fork PRs.
-- No hosted E2E (Tier 2 stays local-only) — fails the spec acceptance
+- No hosted E2E (Tier 2 stays local-only): fails the spec acceptance
   bullet about native proof on workflow_dispatch.
 
 ## rationale
@@ -98,10 +98,10 @@ the path.
 
 ## evidence
 
-- `specs/0012-mobile-release-and-agentic-sdlc/requirements.md` —
+- `specs/0012-mobile-release-and-agentic-sdlc/requirements.md`:
   R-MOBREL-005 acceptance text.
-- `.github/workflows/mobile-e2e.yml` — the workflow.
-- `ops/releases/001-2026-05-22-spec-0012-tier2-bootstrap.md` — the
+- `.github/workflows/mobile-e2e.yml`: the workflow.
+- `ops/releases/001-2026-05-22-spec-0012-tier2-bootstrap.md`: the
   ledger entry recording the run URLs and the Gradle failure.
 
 ## rollback

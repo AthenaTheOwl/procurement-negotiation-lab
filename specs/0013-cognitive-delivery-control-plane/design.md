@@ -53,36 +53,36 @@ README documents the eight modes.
 
 Holds the agent contract plus the operating-model layer:
 
-- `AGENTS.md` — single contract a coding agent reads first.
-- `skills/<id>/SKILL.md` — packaged recurring patterns. The first
+- `AGENTS.md`: single contract a coding agent reads first.
+- `skills/<id>/SKILL.md`: packaged recurring patterns. The first
   graduated skill is `run-factory-task`, which packages the existing
   `scripts/factory/` orchestrator.
-- `roles/<role-id>/` — six baseline role contracts (control.coordinator,
+- `roles/<role-id>/`: six baseline role contracts (control.coordinator,
   product.spec-writer, engineering.implementation,
   engineering.code-reviewer, science.proof-gate-runner,
   learning.dream-orchestrator). Each role carries `role.yaml`,
   `instructions.md`, `tools.yaml` (role-scoped subset), `output.schema.json`,
   and `gates.yaml`.
-- `tools.yaml` — central tool registry that all roles draw from.
-- `policies/*.yaml` — declarative permission rules evaluated by priority.
-- `state-machines/*.yaml` — spec-lifecycle, run-lifecycle,
+- `tools.yaml`: central tool registry that all roles draw from.
+- `policies/*.yaml`: declarative permission rules evaluated by priority.
+- `state-machines/*.yaml`: spec-lifecycle, run-lifecycle,
   release-lifecycle.
-- `workflows/*.yaml` — single-change, weekly-dream, incident-response,
+- `workflows/*.yaml`: single-change, weekly-dream, incident-response,
   mobile-release.
-- `CATALOG.md` — TODO ledger of the 44 roles not yet installed.
+- `CATALOG.md`: TODO ledger of the 44 roles not yet installed.
 
 ### `ops/`
 
 Adds two ledgers and a schemas cache, beside the existing factory
 infrastructure:
 
-- `RELEASE_LEDGER.md` — new. One entry per released commit.
-- `RESET_LEDGER.md` — new. One entry per force-push or rollback.
-- `schemas-cache/` — new. Mirrors the athena-site contracts so CI runs
+- `RELEASE_LEDGER.md`: new. One entry per released commit.
+- `RESET_LEDGER.md`: new. One entry per force-push or rollback.
+- `schemas-cache/`: new. Mirrors the athena-site contracts so CI runs
   offline.
-- `event-log/YYYY-MM-DD.jsonl` — new. One JSON event per line per day.
+- `event-log/YYYY-MM-DD.jsonl`: new. One JSON event per line per day.
 - `run-ledger.md`, `factory.db`, `factory-artifacts/`, `factory-tasks/`,
-  `proof_gates.json`, `qa-evidence/`, `releases/` — unchanged. The
+  `proof_gates.json`, `qa-evidence/`, `releases/`, unchanged. The
   factory subsystem keeps its existing shape.
 
 ## Scripts
@@ -125,19 +125,19 @@ that single DEC. The `CDCP` prefix joins the existing prefix set.
 
 ## Cross-repo links
 
-- `../athena-site/ops/control-plane.md` — the charter that names the
+- `../athena-site/ops/control-plane.md`: the charter that names the
   contracts.
-- `../athena-site/ops/schemas/decision.schema.json` — the contract for
+- `../athena-site/ops/schemas/decision.schema.json`: the contract for
   DEC files in this repo.
-- `../athena-site/ops/schemas/role.schema.json` — the contract for
+- `../athena-site/ops/schemas/role.schema.json`: the contract for
   role records.
-- `../athena-site/ops/schemas/tool.schema.json` — the contract for
+- `../athena-site/ops/schemas/tool.schema.json`: the contract for
   tool registry entries.
-- `../athena-site/ops/schemas/policy.schema.json` — the contract for
+- `../athena-site/ops/schemas/policy.schema.json`: the contract for
   policy rules.
-- `../athena-site/ops/schemas/skill.schema.json` — the contract for
+- `../athena-site/ops/schemas/skill.schema.json`: the contract for
   SKILL.md front-matter.
-- `../athena-site/ops/schemas/dream-output.schema.json` — the contract
+- `../athena-site/ops/schemas/dream-output.schema.json`: the contract
   for future dream outputs.
 
 ## Failure modes

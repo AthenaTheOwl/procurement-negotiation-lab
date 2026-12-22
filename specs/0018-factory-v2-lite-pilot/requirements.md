@@ -1,4 +1,4 @@
-# Spec 0018 — Factory v2-lite pilot requirements
+# Spec 0018: Factory v2-lite pilot requirements
 
 A kill-or-continue pilot of multi-phase SDLC orchestration on 3 of the 42 new portfolio repos. v2-lite adds the smallest set of factory changes that can carry a vision/design/impl/test/deploy flow without inventing new worker classes; the pilot tells us whether the multi-phase shape earns its keep before scaling to the other 39.
 
@@ -8,13 +8,13 @@ The full plan is in DEC-FACTORY-V2-LITE-001. This file lists the gate-checked re
 Task YAML accepts an optional `phase` string drawn from the closed set `{vision, design, impl, test, deploy}`. Default is `impl` (backward-compatible with pre-v2 tasks).
 
 ### R-FACVL-002: persona field on tasks
-Task YAML accepts an optional `persona` string. Default is `"default"`. No closed-set validation — the persona names a prompt template the runner uses to specialize the worker.
+Task YAML accepts an optional `persona` string. Default is `"default"`. No closed-set validation: the persona names a prompt template the runner uses to specialize the worker.
 
 ### R-FACVL-003: test_matrix field
 Task YAML accepts an optional `test_matrix` list. Each entry is `{tier, cmd, blocking?, name?, cwd?}` with `tier` drawn from `{unit, integration, interface, chaos, edge, functional}`. Each entry converts to a `GateSpec` at load time with a canonical name `tier:<tier>[:short-name]`.
 
 ### R-FACVL-004: phase and persona on events
-Every worker-emitting pipeline event (plan, implement, review, gates) carries `phase` and `persona` in the event payload. The `pipeline.start` event additionally records the test-matrix size so downstream readers can recognize multi-tier runs.
+Every worker-emitting pipeline event (plan, implement, review, gates) carries `phase` and `persona` in the event payload. The `pipeline.start` event also records the test-matrix size so downstream readers can recognize multi-tier runs.
 
 ### R-FACVL-005: pipeline reads matrix gates
 The pipeline executes gates from `task.all_gates()` (= `task.gates + [e.to_gate() for e in task.test_matrix]`) in both dry-run and real execution. Replay-equivalence hashes on `pipeline.start` and the final Run record use the same method so the cross-check from DEC-FACTORY-008 stays valid.

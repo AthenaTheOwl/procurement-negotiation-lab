@@ -75,11 +75,11 @@ pass equals one routed task.
 
 ## alternatives
 
-- One factory task per unchecked task line — breaks the
+- One factory task per unchecked task line: breaks the
   "pass = ship together" rhythm the spec ledger enforces.
-- Code-driven expansion with no review checkpoints — violates the CDCP
+- Code-driven expansion with no review checkpoints: violates the CDCP
   rule that meaningful work surfaces for review before it lands.
-- Emit JSON instead of YAML — splits the file format on origin and
+- Emit JSON instead of YAML: splits the file format on origin and
   forces two loader code paths.
 
 ## rationale
@@ -92,11 +92,11 @@ on both origins keeps `scripts/factory/task.py` as the single loader.
 
 ## evidence
 
-- `specs/0009-factory-dev-control-plane/requirements.md` — R-FACTORY-002
+- `specs/0009-factory-dev-control-plane/requirements.md`: R-FACTORY-002
   acceptance bullets.
-- `scripts/factory/spec_tasks.py` — `expand_spec_to_tasks`,
+- `scripts/factory/spec_tasks.py`: `expand_spec_to_tasks`,
   `_parse_unchecked_passes`, and the default checkpoint/gate set.
-- `scripts/factory/task.py` — the YAML loader the generated files
+- `scripts/factory/task.py`: the YAML loader the generated files
   share with hand-authored tasks.
 
 ## rollback

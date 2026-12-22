@@ -1,4 +1,4 @@
-# Spec 0009 - status snapshot
+# Spec 0009: status snapshot
 
 Snapshot, not a substitute for `requirements.md` + `traceability.md`. Update
 this table whenever a requirement flips state. PARTIAL stays PARTIAL until
@@ -74,7 +74,7 @@ ledger.
   (`resources/list`) returns the factory store and the artifact tree;
   no R-FACTORY-* names which resources MUST be exposed.
 
-## Next pass - proposed slice
+## Next pass: proposed slice
 
 1. Promote R-SPEC-009 to a real DEC-SPEC-009 once the cross-spec
    discipline backfill cluster lands.

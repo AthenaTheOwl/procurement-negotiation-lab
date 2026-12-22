@@ -48,7 +48,7 @@
    for larger action sets.
 2. **Lipschitz constants per mechanism**. R-PROP-010 requires each
    mechanism to declare a Lipschitz constant for the
-   stability check. Some mechanisms (notably ADMM with default
+   stability check. Some mechanisms (especially ADMM with default
    step-size) do not have a closed-form Lipschitz constant; a
    follow-up DEC tracks empirical bounds.
 3. **Hypothesis shrinking on real-valued strategies**. Hypothesis's

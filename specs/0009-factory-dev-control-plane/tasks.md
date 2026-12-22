@@ -1,26 +1,26 @@
 # tasks: factory dev control plane
 
-## Pass A - MCP surface
+## Pass A: MCP surface
 
 - [x] **A1**: Add `scripts/factory/mcp_server.py`. *(R-FACTORY-001)*
 - [x] **A2**: Expose status, show, expand-spec, and dry-run route tools.
   *(R-FACTORY-001)*
 - [x] **A3**: Add MCP server tests. *(R-FACTORY-001)*
 
-## Pass B - spec task expansion
+## Pass B: spec task expansion
 
 - [x] **B1**: Add `scripts/factory/spec_tasks.py`. *(R-FACTORY-002)*
 - [x] **B2**: Wire `--expand-spec` into the CLI. *(R-FACTORY-002)*
 - [x] **B3**: Add expansion tests. *(R-FACTORY-002)*
 
-## Pass C - dual review and metadata
+## Pass C: dual review and metadata
 
 - [x] **C1**: Add `review.reviewers` task YAML support. *(R-FACTORY-003)*
 - [x] **C2**: Run bounded multi-review in the pipeline. *(R-FACTORY-003)*
 - [x] **C3**: Add JSON/JSONL CLI metadata parsing. *(R-FACTORY-004)*
 - [x] **C4**: Add tests for dual review and metadata parsing. *(R-FACTORY-003, R-FACTORY-004)*
 
-## Pass D - routing
+## Pass D: routing
 
 - [x] **D1**: Add `scripts/factory/router.py`. *(R-FACTORY-005)*
 - [x] **D2**: Wire `--run-many` into the CLI. *(R-FACTORY-005)*
@@ -28,7 +28,7 @@
   *(R-FACTORY-005)*
 - [x] **D4**: Add fallback routing tests. *(R-FACTORY-005)*
 
-## Pass E - factory console
+## Pass E: factory console
 
 - [x] **E1**: Add a web Factory console route reachable from home.
   *(R-FACTORY-006)*
@@ -38,7 +38,7 @@
   *(R-FACTORY-006)*
 - [x] **E4**: Add UI rendering tests for the console. *(R-FACTORY-006)*
 
-## Pass F - run-evidence emission
+## Pass F: run-evidence emission
 
 - [x] **F1**: Add `src/procurement_lab/run_evidence.py` emitter with
   canonicalization, hashing, and Event/Run writers.
@@ -60,7 +60,7 @@
   test that exercises the pipeline and asserts on the produced
   ledger and Run record. *(R-FACTORY-RUN-EVIDENCE-001..005)*
 
-## Pass G - run-evidence cross-checks (DEC-FACTORY-008)
+## Pass G: run-evidence cross-checks (DEC-FACTORY-008)
 
 - [x] **G1**: Fix the emitter so `tool.call.started` /
   `tool.call.completed` carry `tool_name` (the worker name) and
@@ -82,7 +82,7 @@
   a positive test against a well-formed baseline.
   *(R-FACTORY-RUN-EVIDENCE-007..010)*
 
-## Pass H - factory replay command (DEC-FACTORY-009)
+## Pass H: factory replay command (DEC-FACTORY-009)
 
 - [x] **H1**: Add `scripts/replay_run.py` with the documented CLI:
   loads the recorded Run + ledger, verifies HEAD matches the recorded
@@ -104,7 +104,7 @@
   case plus four negatives (HEAD mismatch, missing Run record, missing
   ledger, synthetic divergence). *(R-FACTORY-RUN-EVIDENCE-011..014)*
 
-## Pass I - portable repo:// URI migration (DEC-FACTORY-010)
+## Pass I: portable repo:// URI migration (DEC-FACTORY-010)
 
 - [x] **I1**: Add the URI helpers to `src/procurement_lab/run_evidence.py`
   (`build_repo_uri`, `build_artifact_uri`, `resolve_uri`,
@@ -137,7 +137,7 @@
   the committed sample by glob and handle both URI forms.
   *(R-FACTORY-RUN-EVIDENCE-015..018)*
 
-## Pass J - CI enforcement of run-evidence chain (DEC-FACTORY-011)
+## Pass J: CI enforcement of run-evidence chain (DEC-FACTORY-011)
 
 - [x] **J1**: Add `.github/workflows/run-evidence-gates.yml` with
   `on: pull_request` and `on: push: branches: [main]` triggers,
@@ -168,7 +168,7 @@
   renamed workflow file fails spec-check.
   *(R-FACTORY-RUN-EVIDENCE-019..022)*
 
-## Pass K - replay-determinism test fixture (DEC-FACTORY-012)
+## Pass K: replay-determinism test fixture (DEC-FACTORY-012)
 
 - [x] **K1**: Add `tests/factory/test_replay_determinism.py` that
   replays the canonical sample `run-960d6b107160` `RERUNS` times
@@ -200,7 +200,7 @@
   renamed job fails spec-check.
   *(R-FACTORY-RUN-EVIDENCE-023..025)*
 
-## Pass L - addendum-6 emission slice + replay timestamp fix (DEC-FACTORY-013)
+## Pass L: addendum-6 emission slice + replay timestamp fix (DEC-FACTORY-013)
 
 - [x] **L1**: Extend `WorkerResult.metadata` in
   `scripts/factory/workers.py` so every worker invocation (real or
@@ -248,7 +248,7 @@
   `test_now_iso_filename_is_microsecond_resolution`.
   *(R-FACTORY-RUN-EVIDENCE-026..028)*
 
-## Pass M - chaos test suite (DEC-FACTORY-014)
+## Pass M: chaos test suite (DEC-FACTORY-014)
 
 - [x] **M1**: Add `tests/factory/test_chaos_run_evidence.py`. The
   suite defines `test_canonical_sample_validates_clean` as a
@@ -290,7 +290,7 @@
   deleted job fails spec-check.
   *(R-FACTORY-RUN-EVIDENCE-029..031)*
 
-## Pass N - systems-thinking adoption (DEC-FACTORY-015)
+## Pass N: systems-thinking adoption (DEC-FACTORY-015)
 
 - [x] **N1**: Refresh `ops/schemas-cache/decision.schema.json`,
   `ops/schemas-cache/dream-output.schema.json`, and
@@ -322,7 +322,7 @@
   fields on the DEC itself so the discipline is self-applying.
   *(R-FACTORY-RUN-EVIDENCE-032..035)*
 
-## Pass O - scheduled replay freshness (DEC-FACTORY-020)
+## Pass O: scheduled replay freshness (DEC-FACTORY-020)
 
 - [x] **O1**: Add `.github/workflows/replay-freshness.yml` on
   `cron: "17 6 1,15 * *"` plus `workflow_dispatch` with

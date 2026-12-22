@@ -72,11 +72,11 @@ for every promotion records the per-tier status.
 
 ## alternatives
 
-- Single test gate — flattens cost across seconds, minutes, and hours
+- Single test gate: flattens cost across seconds, minutes, and hours
   of work; hides real device regressions behind unit green.
-- Two tiers (CI green / production green) — conflates Tier 0/1 with
+- Two tiers (CI green / production green): conflates Tier 0/1 with
   Tier 2, which is the failure mode the spec calls out.
-- Tier the proof but skip the per-PR tier tag — the ledger cannot tell
+- Tier the proof but skip the per-PR tier tag, so the ledger cannot tell
   whether a merge exercised Tier 2.
 
 ## rationale
@@ -90,13 +90,13 @@ per PR keeps the ledger honest.
 
 ## evidence
 
-- `specs/0012-mobile-release-and-agentic-sdlc/requirements.md` —
+- `specs/0012-mobile-release-and-agentic-sdlc/requirements.md`:
   R-MOBREL-002 acceptance text.
-- `specs/0012-mobile-release-and-agentic-sdlc/STATUS.md` — the
+- `specs/0012-mobile-release-and-agentic-sdlc/STATUS.md`: the
   coverage table.
-- `apps/mobile/.maestro/README.md` — the tier-mapped table at the
+- `apps/mobile/.maestro/README.md`: the tier-mapped table at the
   bottom.
-- `ops/releases/001-2026-05-22-spec-0012-tier2-bootstrap.md` — the
+- `ops/releases/001-2026-05-22-spec-0012-tier2-bootstrap.md`: the
   worked per-tier status entry.
 
 ## rollback

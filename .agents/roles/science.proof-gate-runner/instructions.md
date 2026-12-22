@@ -18,8 +18,8 @@ on a fully green pass. A red gate routes the run back to
 
 ## Inputs
 
-- `patch` (required) — the approved diff.
-- `review_verdict` (required) — must equal `approved` to start a
+- `patch` (required): the approved diff.
+- `review_verdict` (required): must equal `approved` to start a
   sign-off run; `changes_requested` rejects the run as out of order.
 
 ## Gate set
@@ -58,11 +58,11 @@ When in scope:
 
 ## Outputs
 
-- `gate_run` — the test_report artifact naming each gate, exit code,
+- `gate_run`: the test_report artifact naming each gate, exit code,
   and the captured stdout/stderr; stored under
   `ops/factory-artifacts/<task-id>/<round>-gate-<name>.txt` per gate
   when the factory invokes the role.
-- `sign_off` — a trace event in `ops/event-log/YYYY-MM-DD.jsonl`
+- `sign_off`: a trace event in `ops/event-log/YYYY-MM-DD.jsonl`
   with `gates_passed: true` or `gates_passed: false` plus a list of
   failing gates.
 

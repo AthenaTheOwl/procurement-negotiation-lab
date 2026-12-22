@@ -90,11 +90,11 @@ the math" toggle.
 
 ## alternatives
 
-- Math-first ordering — filters out the layperson audience the
+- Math-first ordering: filters out the layperson audience the
   simulator was built for.
-- Docs-only tutorial — breaks the on-app surface rule and routes the
+- Docs-only tutorial: breaks the on-app surface rule and routes the
   learner away from the simulator at the wrong moment.
-- Inline every section into a Level — inflates each Level into a
+- Inline every section into a Level: inflates each Level into a
   textbook page and loses the reference reading mode.
 
 ## rationale
@@ -108,14 +108,14 @@ DEC-PLAY-003 records on PLAY, applied to the reference surface.
 
 ## evidence
 
-- `specs/0001-polished-simulator/requirements.md` — R-STUDY-001 names
+- `specs/0001-polished-simulator/requirements.md`: R-STUDY-001 names
   the six required sections.
-- `apps/web/src/surfaces/sandbox/SandboxApp.tsx` — the
+- `apps/web/src/surfaces/sandbox/SandboxApp.tsx`: the
   `study-surface` section and the "open the math" toggle wiring.
-- `docs/tutorial.md` — the off-app reference companion.
-- `packages/engine/src/data/glossary.ts` — the shared glossary the
+- `docs/tutorial.md`: the off-app reference companion.
+- `packages/engine/src/data/glossary.ts`: the shared glossary the
   STUDY surface and the Levels both read from.
-- `decisions/DEC-PLAY-003-consequence-before-math.md` — the
+- `decisions/DEC-PLAY-003-consequence-before-math.md`: the
   consequence-before-math discipline this DEC inherits.
 
 ## rollback

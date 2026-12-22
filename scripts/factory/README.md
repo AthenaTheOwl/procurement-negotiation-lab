@@ -1,6 +1,6 @@
 # scripts/factory
 
-A small in-repo orchestrator. Same conventions as `scripts/spec_check.py` —
+A small in-repo orchestrator. Same conventions as `scripts/spec_check.py`:
 runs as a Python script against this repo, not a separate package.
 
 ## What it does
@@ -92,7 +92,7 @@ ops/factory-artifacts/<task-id>/
 ```
 
 The SQLite events table stores opaque references (`{task_id, kind, round,
-path, sha1, size}`) to each artifact — never the blob. This keeps the DB
+path, sha1, size}`) to each artifact, never the blob. This keeps the DB
 small, makes diffs grep-able, and lets you delete `ops/factory.db` without
 losing per-task content.
 

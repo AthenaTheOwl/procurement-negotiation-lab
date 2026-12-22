@@ -51,7 +51,7 @@ adoption_ladder:
     - defects_escaped
     - stop_reason_distribution
 ---
-# DEC-FACTORY-METRICS-001 — Factory metrics ledger
+# DEC-FACTORY-METRICS-001: Factory metrics ledger
 
 **Date:** 2026-06-21
 **Status:** accepted (PR1 of the metrics + budget hardening lane)
@@ -84,13 +84,13 @@ budget work (PR2) plugs in without a migration.
 The ledger immediately earned its keep by exposing that the rosy numbers were an
 instrumentation artifact:
 
-- Computed from events alone, clean rate read **100% / 0% rework** — false. The
+- Computed from events alone, clean rate read **100% / 0% rework** (false). The
   SQLite ledger rarely writes a `review.needs_patch`, so the event signal is
   blind to iteration.
 - Computed from the **defect log** (which records every gate-failure with its
   round), the honest numbers are **58% clean / 42% rework**, avg 0.5 patch rounds.
   That matches the by-hand batch trend (2/5 → 4/5 → 5/5).
-- Top first-pass failure mode, by far: **missing contract artifacts** —
+- Top first-pass failure mode, by far: **missing contract artifacts**:
   PRODUCT_BRIEF (×19), SYSTEM_MAP (×19), specs/0002-design files (×10 each),
   reports-present (×11). The IMPLEMENT prompt / templates should front-load these;
   it would cut the 42% rework directly.
@@ -108,10 +108,10 @@ the event-based path as a fallback.
    a resolved marker on a done task," not 331 shipped bugs. Fix: set
    `resolved_in_round` when a re-run passes the previously-failed gate. Pairs with
    PR2.
-2. **Gate failures aren't named in events** — only in the defect log. Either tag
+2. **Gate failures aren't named in events**: only in the defect log. Either tag
    the `gate.failed` event payload with the gate name, or keep reading names from
    defects (current choice).
-3. **Patch rounds aren't logged as events** — derive from defect rounds (current
+3. **Patch rounds aren't logged as events**: derive from defect rounds (current
    choice) or start emitting `review.needs_patch` consistently.
 
 ## Next

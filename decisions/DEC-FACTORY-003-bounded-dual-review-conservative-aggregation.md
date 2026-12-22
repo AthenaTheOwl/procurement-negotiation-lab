@@ -77,11 +77,11 @@ mark the task `blocked` and surface to a human.
 
 ## alternatives
 
-- Single reviewer per task — one set of priors; dual review catches
+- Single reviewer per task: one set of priors; dual review catches
   blind spots a single model holds.
-- Majority vote — lets two over-confident reviewers outvote a real
+- Majority vote: lets two over-confident reviewers outvote a real
   defect.
-- Unbounded debate until reviewers agree — spins indefinitely on a
+- Unbounded debate until reviewers agree. It spins indefinitely on a
   no-resolution disagreement.
 
 ## rationale
@@ -96,12 +96,12 @@ the aggregate outcome back to a specific reviewer. The
 
 ## evidence
 
-- `specs/0009-factory-dev-control-plane/requirements.md` — R-FACTORY-003
+- `specs/0009-factory-dev-control-plane/requirements.md`: R-FACTORY-003
   acceptance bullets.
-- `scripts/factory/pipeline.py` — `_run_reviewers`,
+- `scripts/factory/pipeline.py`: `_run_reviewers`,
   `_combined_review_status`, and the `max_patch_rounds` cap in
   `_run_implement_loop`.
-- `scripts/factory/task.py` — `ReviewSpec.reviewers` and the YAML
+- `scripts/factory/task.py`: `ReviewSpec.reviewers` and the YAML
   loader path that normalizes singular and plural shapes.
 
 ## rollback

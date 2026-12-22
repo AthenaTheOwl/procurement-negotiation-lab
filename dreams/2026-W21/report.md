@@ -7,22 +7,22 @@ role. Lookback window: 2026-05-18 through 2026-05-24 inclusive.
 
 Sources scanned:
 
-- `git log --since="2026-05-18"` — 30 commits on `main`.
-- `ops/RELEASE_LEDGER.md` — 6 entries dated 2026-05-21 and
+- `git log --since="2026-05-18"`: 30 commits on `main`.
+- `ops/RELEASE_LEDGER.md`: 6 entries dated 2026-05-21 and
   2026-05-22 covering Levels, sandbox guardrails, EAS profiles,
   Maestro coverage, the Gradle blocker, and the spec 0012 ledger.
-- `ops/releases/001-2026-05-22-spec-0012-tier2-bootstrap.md` — the
+- `ops/releases/001-2026-05-22-spec-0012-tier2-bootstrap.md`: the
   one shipped release entry with hosted CI run URLs and Tier 2
   failure attribution.
-- `ops/run-ledger.md` — historical factory runs (latest row is the
+- `ops/run-ledger.md`: historical factory runs (latest row is the
   2026-05-14 spec 0009 pass).
-- `ops/factory-tasks/` and `ops/factory-artifacts/` — two checked-in
+- `ops/factory-tasks/` and `ops/factory-artifacts/`: two checked-in
   example task YAMLs plus five artifact directories from prior dry
   and dual-review runs.
-- `decisions/` — DEC-CDCP-001, DEC-MOBREL-001..005, and the
+- `decisions/`: DEC-CDCP-001, DEC-MOBREL-001..005, and the
   DEC-FACTORY-001..005 backfill that landed in the same agent run
   as this dream pass.
-- `ops/event-log/2026-05-24.jsonl` — 12 events covering the CDCP
+- `ops/event-log/2026-05-24.jsonl`: 12 events covering the CDCP
   install, the MOBREL backfill, and the FACTORY backfill.
 
 Six Python gates run on every push (`spec_check`, `voice_lint`,
@@ -35,38 +35,38 @@ Six Python gates run on every push (`spec_check`, `voice_lint`,
 This v1 pass runs three of the eight modes documented in
 `dreams/README.md`:
 
-1. **memory_consolidation** — three candidates that should become
+1. **memory_consolidation**: three candidates that should become
    persistent `.agents/AGENTS.md` notes for the next agent loop.
-2. **skill_extraction** — zero candidates. No pattern recurred at
+2. **skill_extraction**: zero candidates. No pattern recurred at
    least three times in the week's commits. The
    factory-task-from-spec pattern (`scripts/factory/spec_tasks.py`)
    has been used in spec 0009 only, so it does not yet earn its
    own skill graduation.
-3. **eval_generation** — two regression-test candidates that pin
+3. **eval_generation**: two regression-test candidates that pin
    load-bearing behaviors against accidental removal.
 
 Skipped modes (each with a "reopen when" precondition):
 
-- **failure_clustering** — reopen when there are at least two
+- **failure_clustering**: reopen when there are at least two
   hosted-CI failure runs whose failure modes can be clustered. The
   week has exactly one failed Maestro run mode (Gradle
   `assembleDebug`), already captured in
   `ops/releases/001-2026-05-22-spec-0012-tier2-bootstrap.md`.
   Clustering needs more than one cluster member.
-- **adversarial_simulation** — reopen when a known-fragile path
+- **adversarial_simulation**: reopen when a known-fragile path
   (scenario JSON validator, ADMM solver, participant strategy) has
   a recent green-tests-but-real-defect run. The week's tests are
   all green; there is no fragile path that the existing 92 pytest
   + 449 vitest cases failed to catch.
-- **counterfactual** — reopen when a past factory run has an
+- **counterfactual**: reopen when a past factory run has an
   artifact pair (plan + review) interesting enough to replay with
   a different prompt or model. The five archived runs under
   `ops/factory-artifacts/` are dry-run stubs; replaying them with
   a different model would produce the same stub output.
-- **architecture_drift_detection** — reopen when a spec promises a
+- **architecture_drift_detection**: reopen when a spec promises a
   folder the file tree does not provide or vice versa. The week's
   `spec_check.py` runs clean across all 13 active specs.
-- **prompt_patch_generation** — reopen when a factory worker prompt
+- **prompt_patch_generation**: reopen when a factory worker prompt
   in `scripts/factory/pipeline.py` has produced a drifted output
   in a real (non-stub) run. The week's prompts are unchanged and
   every checked-in artifact came from a stub worker.

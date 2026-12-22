@@ -48,13 +48,13 @@ runtime detail.
 
 ## evidence
 
-- `decisions/DEC-MOBREL-001-eas-three-profile-strategy.md` — the
+- `decisions/DEC-MOBREL-001-eas-three-profile-strategy.md`: the
   decision that names the three-profile shape and its rationale.
-- `apps/mobile/eas.json` — the file under test.
-- `specs/0012-mobile-release-and-agentic-sdlc/STATUS.md` — records
+- `apps/mobile/eas.json`: the file under test.
+- `specs/0012-mobile-release-and-agentic-sdlc/STATUS.md`: records
   R-MOBREL-001 as COVERED with this DEC as evidence.
 - `1749277 dec: backfill R-MOBREL-001..005 decisions for spec 0012`
-  — the W21 commit that closed the DEC ledger this test would pin.
+  (the W21 commit that closed the DEC ledger this test would pin).
 
 ## promotion path
 

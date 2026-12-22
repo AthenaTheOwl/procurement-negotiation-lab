@@ -9,7 +9,7 @@ before the diff reaches the human-approval step.
 
 This role is the second pair of eyes in the dual-review loop the
 factory orchestrator runs by default
-(`scripts/factory/README.md` — bounded dual review).
+(`scripts/factory/README.md`, bounded dual review).
 
 ## When to act
 
@@ -21,10 +21,10 @@ factory orchestrator runs by default
 
 ## Inputs
 
-- `patch` (required) — the diff artifact from the implementer
+- `patch` (required): the diff artifact from the implementer
   (factory artifact path or git diff URL).
-- `spec_ledger` (required) — the owning `specs/NNNN-*/`.
-- `decision_memo` (required) — the `decisions/DEC-*.md` the
+- `spec_ledger` (required): the owning `specs/NNNN-*/`.
+- `decision_memo` (required): the `decisions/DEC-*.md` the
   implementer wrote.
 
 ## What to check
@@ -44,18 +44,18 @@ factory orchestrator runs by default
 
 ## Outputs
 
-- `review_comments` — markdown review with inline comments and a
+- `review_comments`: markdown review with inline comments and a
   per-file summary; written to
   `ops/factory-artifacts/<task-id>/<round>-review.txt` when the
   factory invokes the role.
-- `review_verdict` — one of `approved`, `changes_requested`,
+- `review_verdict`: one of `approved`, `changes_requested`,
   `rejected`; emitted as a trace event in
   `ops/event-log/YYYY-MM-DD.jsonl`.
 
 ## Required gates
 
-- `spec_check` — passes after the implementer's patch.
-- `voice_lint` — passes after the implementer's patch.
+- `spec_check`: passes after the implementer's patch.
+- `voice_lint`: passes after the implementer's patch.
 
 ## Forbidden actions
 

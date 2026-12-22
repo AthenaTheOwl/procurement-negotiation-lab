@@ -30,26 +30,26 @@ end, including resumes after a checkpoint pause.
 
 ## Key files
 
-- `scripts/factory/state.py` — SQLite schema, task and event rows,
+- `scripts/factory/state.py`: SQLite schema, task and event rows,
   trace IDs, `last_thread_id` / `last_run_id` columns.
-- `scripts/factory/pipeline.py` — the plan/implement/review/commit/push
+- `scripts/factory/pipeline.py`: the plan/implement/review/commit/push
   state machine and the bounded dual-review aggregation.
-- `scripts/factory/workers.py` — CLI worker abstraction with real-ID
+- `scripts/factory/workers.py`: CLI worker abstraction with real-ID
   parsing (Claude/Codex JSON, JSONL, stderr) and tagged synthetic
   fallback.
-- `scripts/factory/worktree.py` — per-task git worktree isolation as
+- `scripts/factory/worktree.py`: per-task git worktree isolation as
   a sibling directory (`<repo>-task-<id>/`).
-- `scripts/factory/task.py` — task YAML schema and validation.
-- `scripts/factory/artifacts.py` — artifact-as-ref store under
+- `scripts/factory/task.py`: task YAML schema and validation.
+- `scripts/factory/artifacts.py`: artifact-as-ref store under
   `ops/factory-artifacts/<task-id>/`.
-- `scripts/factory/router.py` — multi-task fan-out with LangGraph if
+- `scripts/factory/router.py`: multi-task fan-out with LangGraph if
   the `factory` extra is installed, ThreadPoolExecutor otherwise.
-- `scripts/factory/mcp_server.py` — narrow MCP stdio surface
+- `scripts/factory/mcp_server.py`: narrow MCP stdio surface
   exposing `factory_status`, `factory_show`, `factory_expand_spec`,
   and `factory_run_many_dry`. No shell-exec tool.
-- `scripts/factory/spec_tasks.py` — expands an active spec's unchecked
+- `scripts/factory/spec_tasks.py`: expands an active spec's unchecked
   `tasks.md` entries into review-gated factory task YAML.
-- `scripts/factory/run.py` — CLI entry point.
+- `scripts/factory/run.py`: CLI entry point.
 
 ## Artifact-as-ref pattern
 
@@ -111,11 +111,11 @@ command list the task YAML carries.
 
 ## Where the DECs live
 
-- [DEC-FACTORY-001](../decisions/DEC-FACTORY-001-narrow-mcp-stdio-no-shell-tool.md) — narrow MCP stdio surface with a fixed tool set, no shell-exec.
-- [DEC-FACTORY-002](../decisions/DEC-FACTORY-002-spec-tasks-expanded-into-review-gated-yaml.md) — unchecked `tasks.md` entries expand into review-gated YAML grouped by pass.
-- [DEC-FACTORY-003](../decisions/DEC-FACTORY-003-bounded-dual-review-conservative-aggregation.md) — bounded dual review with conservative aggregation.
-- [DEC-FACTORY-004](../decisions/DEC-FACTORY-004-real-cli-ids-win-tagged-synthetic-fallback.md) — real CLI metadata IDs win; synthetic fallback carries a `tagged:` prefix.
-- [DEC-FACTORY-005](../decisions/DEC-FACTORY-005-optional-langgraph-router-threadpool-fallback.md) — optional LangGraph router with a ThreadPool fallback.
+- [DEC-FACTORY-001](../decisions/DEC-FACTORY-001-narrow-mcp-stdio-no-shell-tool.md): narrow MCP stdio surface with a fixed tool set, no shell-exec.
+- [DEC-FACTORY-002](../decisions/DEC-FACTORY-002-spec-tasks-expanded-into-review-gated-yaml.md): unchecked `tasks.md` entries expand into review-gated YAML grouped by pass.
+- [DEC-FACTORY-003](../decisions/DEC-FACTORY-003-bounded-dual-review-conservative-aggregation.md): bounded dual review with conservative aggregation.
+- [DEC-FACTORY-004](../decisions/DEC-FACTORY-004-real-cli-ids-win-tagged-synthetic-fallback.md): real CLI metadata IDs win; synthetic fallback carries a `tagged:` prefix.
+- [DEC-FACTORY-005](../decisions/DEC-FACTORY-005-optional-langgraph-router-threadpool-fallback.md): optional LangGraph router with a ThreadPool fallback.
 
 ## Current limitations
 

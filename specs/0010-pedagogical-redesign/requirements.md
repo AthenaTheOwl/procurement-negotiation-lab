@@ -16,14 +16,14 @@ expansion.
 
 References (design-only, not runtime dependencies):
 
-- **Brilliant.org** — one-concept-per-screen, manipulable diagrams,
+- **Brilliant.org**: one-concept-per-screen, manipulable diagrams,
   predict-then-reveal pattern.
-- **Duolingo** — gated progression, streaks, retention via small reviews
+- **Duolingo**: gated progression, streaks, retention via small reviews
   before introducing a new idea.
-- **Jackbox** — round-friendly characters with mood, low-effort
+- **Jackbox**: round-friendly characters with mood, low-effort
   high-engagement reveals.
-- **Memrise** — recap-then-introduce pattern between lessons.
-- **Examor** (https://github.com/codeacme17/examor) — active-recall +
+- **Memrise**: recap-then-introduce pattern between lessons.
+- **Examor** (https://github.com/codeacme17/examor): active-recall +
   spaced-repetition idea, plus role-framed question design.
 
 ## Requirements

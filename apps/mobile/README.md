@@ -8,7 +8,7 @@ package, with a mobile-native primitives layer.
 
 - Home screen with "Start playing" / "Continue at Level N"
 - All 8 levels (gap, sweet spot, info, splits, mechanisms, three-party,
-  audit, author your own) — same engine, mobile-native primitives.
+  audit, author your own) with the same engine, mobile-native primitives.
 - Sandbox stub: routes users to the deployed web sandbox.
 
 ## Mobile-vs-web differences

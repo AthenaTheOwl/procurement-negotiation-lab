@@ -77,12 +77,12 @@ closed set. New roles require a code change.
 
 ## alternatives
 
-- Configurable role list driven by scenario JSON — breaks the shared
+- Configurable role list driven by scenario JSON: breaks the shared
   mental model the learn surface teaches.
-- Open-ended free-text role labels — defers typography, color, and
+- Open-ended free-text role labels: defers typography, color, and
   figure SVG to authors and makes the primitive's role-keyed props
   unsatisfiable.
-- Two-role model (buyer plus supplier only) — fits Level 01 but cannot
+- Two-role model (buyer plus supplier only): fits Level 01 but cannot
   represent the multi-party Levels that follow.
 
 ## rationale
@@ -97,13 +97,13 @@ learning lab.
 
 ## evidence
 
-- `specs/0001-polished-simulator/requirements.md` — R-PLAY-001 names
+- `specs/0001-polished-simulator/requirements.md`: R-PLAY-001 names
   the buyer and supplier explicitly and frames role clarity as a
   first-viewport requirement.
-- `apps/web/src/primitives/AgentFigure.tsx` — the `AgentRole`
+- `apps/web/src/primitives/AgentFigure.tsx`: the `AgentRole`
   string-union type and the per-role accent map.
 - `apps/web/src/surfaces/learn/Level01.tsx`,
-  `apps/web/src/surfaces/learn/Level03.tsx` — Level callsites that
+  `apps/web/src/surfaces/learn/Level03.tsx`: Level callsites that
   select roles from the closed set.
 
 ## rollback

@@ -2,7 +2,7 @@
 
 ## W1 (Claude lead, Codex review)
 
-- A1: Author DEC-PROP-001 — property battery scope, per-mechanism
+- A1: Author DEC-PROP-001: property battery scope, per-mechanism
   Lipschitz constants, Pareto enumeration tractability cap.
 - A2: Scaffold `tests/property/` with `__init__.py`, `conftest.py`
   (seed, max_examples cap, scenario validation filter), and

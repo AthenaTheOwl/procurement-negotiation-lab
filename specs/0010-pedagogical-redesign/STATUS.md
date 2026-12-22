@@ -1,4 +1,4 @@
-# spec 0010 - pedagogical redesign + mobile status
+# spec 0010: pedagogical redesign + mobile status
 
 **Date**: 2026-05-19
 **Branch**: `main`
@@ -94,7 +94,7 @@ claims:
   price. A post-verification fix clears stale accepts whenever a new
   counteroffer is posted, so deal closure cannot mix old accept flags
   with newer terms. URL-encoded negotiation notes now preserve UTF-8.
-- **Level 11 — How to coordinate without a solver**. Comparison surface
+- **Level 11: How to coordinate without a solver**. Comparison surface
   for twelve mechanisms (rule engine, posted-price menu, score
   ranking, RFQ, sealed-bid VCG, matching, greedy-with-shadow-prices,
   small LP, price-adjustment loop, ADMM, DP-ADMM, secure MPC). Each
@@ -122,7 +122,7 @@ claims:
 
 ## Phase 8 Additions
 
-- **Level 9 - multi-period commitment workbench**: web + mobile screen, 12-week
+- **Level 9: multi-period commitment workbench**: web + mobile screen, 12-week
   schedule, firm/soft/forecast commitments, closed-form per-week optimum, and
   four presets.
 - **Live RAG bridge in Level 7**: optional fetch against the

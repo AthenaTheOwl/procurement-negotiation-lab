@@ -9,10 +9,10 @@ Three bridges:
    (using Open Contracting field conventions as a reference shape).
 2. **Source-graph mode** that visualizes the network of supplier-buyer-
    product edges; useful for multi-party scenarios authored in 0005.
-3. **Chip-supply-chain-map bridge** — optionally seed scenarios from the
+3. **Chip-supply-chain-map bridge**: optionally seed scenarios from the
    chip-supply-chain-map repo's `nodes.csv` + `edges.csv`. Cross-portfolio
    compounding.
-4. **Supplier-risk-rag-agent bridge** — optionally pull cited risk
+4. **Supplier-risk-rag-agent bridge**: optionally pull cited risk
    evidence from the supplier-risk-rag-agent corpus to seed scenario
    risk_score and citations.
 

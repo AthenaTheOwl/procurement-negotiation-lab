@@ -51,11 +51,11 @@ dataclasses only for SDK aggregate reports.
 
 ## alternatives
 
-- Export every `procurement_lab` module directly - rejected because it would
+- Export every `procurement_lab` module directly: rejected because it would
   make incidental internals look stable.
-- Return only JSON dictionaries - rejected because it would discard existing
+- Return only JSON dictionaries: rejected because it would discard existing
   engine schemas.
-- Start with a single demo helper - rejected because it would not be useful
+- Start with a single demo helper: rejected because it would not be useful
   as a library surface.
 
 ## rationale

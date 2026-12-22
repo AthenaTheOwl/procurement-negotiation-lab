@@ -45,13 +45,13 @@ recording it now means the next install workflow has the rule loaded.
 
 ## evidence
 
-- `3cd9314 spec 0013: install full CDCP (base + operating model)` —
+- `3cd9314 spec 0013: install full CDCP (base + operating model)`:
   the W21 install commit.
-- `decisions/DEC-CDCP-001-install-cdcp-governance.md` — the decision
+- `decisions/DEC-CDCP-001-install-cdcp-governance.md`: the decision
   that bundles the install pattern.
-- `ops/event-log/2026-05-24.jsonl` line 1 — the `cdcp.installed`
+- `ops/event-log/2026-05-24.jsonl` line 1: the `cdcp.installed`
   event that lists the 13 artifacts the install added.
-- `.agents/AGENTS.md` — the file this candidate proposes to extend.
+- `.agents/AGENTS.md`: the file this candidate proposes to extend.
 
 ## promotion path
 

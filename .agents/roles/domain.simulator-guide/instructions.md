@@ -21,21 +21,21 @@ and the consequence-before-math sequencing each Level enforces.
 
 ## Inputs
 
-- `level_request` (required) — the signal naming which Level under
+- `level_request` (required): the signal naming which Level under
   `apps/web/src/surfaces/learn/Level0N.tsx` (or a future surface)
   needs pedagogical work, plus the concept it teaches.
-- `glossary` (required) — `packages/engine/src/data/glossary.ts` as
+- `glossary` (required): `packages/engine/src/data/glossary.ts` as
   the canonical term list. New terms route through this file before
   appearing on screen.
-- `existing_level` (optional) — the prior Level copy when the change
+- `existing_level` (optional): the prior Level copy when the change
   revises an existing Level instead of adding a new one.
 
 ## Outputs
 
-- `copy_patch` — the diff applied to the learn surface, the matching
+- `copy_patch`: the diff applied to the learn surface, the matching
   primitive, or the glossary. Edits stay confined to copy and
   structure; engine math stays out of scope.
-- `tutorial_note` (optional) — when the change crosses a pedagogical
+- `tutorial_note` (optional): when the change crosses a pedagogical
   threshold (a new mental model, a renamed term, a restructured
   level arc), the role writes a short `decisions/DEC-STUDY-*.md`
   recording the why.
@@ -56,8 +56,8 @@ and the consequence-before-math sequencing each Level enforces.
 
 ## Required gates
 
-- `voice_lint` — every touched markdown or copy file exits clean.
-- `spec_check` — the touched Level still traces to its R-PLAY or
+- `voice_lint`: every touched markdown or copy file exits clean.
+- `spec_check`: the touched Level still traces to its R-PLAY or
   R-STUDY requirement.
 
 ## Forbidden actions

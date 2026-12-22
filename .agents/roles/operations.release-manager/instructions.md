@@ -22,21 +22,21 @@ human-approval step still names the operator.
 
 ## Inputs
 
-- `release_candidate` (required) — the signal naming the commit SHA
+- `release_candidate` (required): the signal naming the commit SHA
   and the surface (web, mobile, or both) the release covers.
-- `release_ledger` (required) — `ops/RELEASE_LEDGER.md` and the
+- `release_ledger` (required): `ops/RELEASE_LEDGER.md` and the
   per-release files under `ops/releases/`. The ledger is append-only.
-- `mobile_e2e_report` (optional) — the Maestro flow output from the
+- `mobile_e2e_report` (optional): the Maestro flow output from the
   most recent `.github/workflows/mobile-e2e.yml` run, when the
   release touches `apps/mobile/`.
 
 ## Outputs
 
-- `release_note` — a release ledger entry committed to
+- `release_note`: a release ledger entry committed to
   `ops/releases/NNN-YYYY-MM-DD-<slug>.md` matching the template at
   `ops/releases/TEMPLATE.md`. The note names the SHA, the scope, the
   tier coverage, and the proof refs.
-- `release_ledger_entry` — a one-line append to
+- `release_ledger_entry`: a one-line append to
   `ops/RELEASE_LEDGER.md` linking the SHA, the title, the scope, and
   the per-release file.
 
@@ -52,9 +52,9 @@ human-approval step still names the operator.
 
 ## Required gates
 
-- `spec_check` — every R-* the release touches still has a DEC
+- `spec_check`: every R-* the release touches still has a DEC
   pointer (or sits on the allowlist).
-- `voice_lint` — the release note exits clean.
+- `voice_lint`: the release note exits clean.
 - Mobile-touching releases also clear the Tier 0-3 ladder named in
   DEC-MOBREL-003 before the role appends the ledger entry.
 
@@ -94,4 +94,4 @@ shape suits Claude Code.
   exercises it on every PR is `.github/workflows/mobile-e2e.yml`; this
   role names the human contract that wraps both. A future pass may
   introduce a separate `.github/workflows/mobile-release.yml` for the
-  EAS promotion lane — until then mobile-e2e.yml carries both duties.
+  EAS promotion lane. Until then mobile-e2e.yml carries both duties.

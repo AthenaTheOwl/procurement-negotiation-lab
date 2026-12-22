@@ -112,13 +112,13 @@ DECs ship in later passes, cluster by cluster.
 
 ## alternatives
 
-- Install base layer now and operating-model layer later — staged
+- Install base layer now and operating-model layer later: staged
   install costs more than one pass for a repo this mature.
-- Backfill DECs for every prior R-* in this pass — would produce 91
+- Backfill DECs for every prior R-* in this pass: would produce 91
   shallow records.
-- Framework stack (LangGraph, CrewAI, Strands) — turns over every six
+- Framework stack (LangGraph, CrewAI, Strands): turns over every six
   months; the records survive the framework.
-- 12-screen control-plane SaaS — premature at current artifact volume.
+- 12-screen control-plane SaaS: premature at current artifact volume.
 
 ## rationale
 
@@ -131,12 +131,12 @@ coding agent can read in one place.
 
 ## evidence
 
-- `specs/0013-cognitive-delivery-control-plane/` — the spec ledger
+- `specs/0013-cognitive-delivery-control-plane/`: the spec ledger
   this DEC resolves.
 - The cross-repo charter and the four schemas referenced in the
   front-matter.
 - `../ai-field-brief/decisions/DEC-CDCP-001-install-cdcp-governance.md`
-  — the worked pattern from the sibling repo.
+  (the worked pattern from the sibling repo).
 
 ## rollback
 

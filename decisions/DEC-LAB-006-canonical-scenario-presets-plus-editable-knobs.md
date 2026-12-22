@@ -75,10 +75,10 @@ the preset.
 
 ## alternatives
 
-- Presets only, no knob editor — closes the lab into a catalog.
-- Knob editor only, no presets — leaves the first-time visitor with
+- Presets only, no knob editor: closes the lab into a catalog.
+- Knob editor only, no presets: leaves the first-time visitor with
   seven sliders and no starting point.
-- Arbitrary JSON scenario import — drags in a parser, a validator,
+- Arbitrary JSON scenario import: drags in a parser, a validator,
   and an attack surface, for an authoring use case the spec does not
   ask for.
 
@@ -93,14 +93,14 @@ stable across runs.
 
 ## evidence
 
-- `specs/0002-lab-authoring-workbench/requirements.md` — R-LAB-006
+- `specs/0002-lab-authoring-workbench/requirements.md`: R-LAB-006
   acceptance bullets (three+ presets, one-line setup, so-what,
   editable structural knobs).
-- `packages/engine/src/data/scenarios.ts` — preset definitions with
+- `packages/engine/src/data/scenarios.ts`: preset definitions with
   `id`, `name`, `oneLine`, `soWhat`, `defaults`.
-- `packages/engine/src/model/types.ts` — the typed scenario shape the
+- `packages/engine/src/model/types.ts`: the typed scenario shape the
   knob editor mutates.
-- `packages/engine/src/data/scenarios.test.ts` — preset-shape tests.
+- `packages/engine/src/data/scenarios.test.ts`: preset-shape tests.
 
 ## rollback
 

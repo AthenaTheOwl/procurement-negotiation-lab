@@ -75,11 +75,11 @@ the top of the lab surface. Each scenario preset in
 
 ## alternatives
 
-- Open the lab with the full configuration form — buries the answer
+- Open the lab with the full configuration form: buries the answer
   under fifteen knobs.
-- Hide the so-what behind a "run" button — turns the lab into a form
+- Hide the so-what behind a "run" button: turns the lab into a form
   that produces a result on submit.
-- Show only the JIT-vs-oracle gap — implies the oracle is the goal
+- Show only the JIT-vs-oracle gap, which implies the oracle is the goal
   and skips the mechanism and information axes.
 
 ## rationale
@@ -93,14 +93,14 @@ mechanism choice without full disclosure.
 
 ## evidence
 
-- `specs/0002-lab-authoring-workbench/requirements.md` — R-LAB-005
+- `specs/0002-lab-authoring-workbench/requirements.md`: R-LAB-005
   acceptance bullets (value left on table, best non-oracle mechanism,
   value of information).
-- `packages/engine/src/model/simulation.ts` — `mechanismScore` and the
+- `packages/engine/src/model/simulation.ts`: `mechanismScore` and the
   per-scenario "so-what" computation.
-- `packages/engine/src/data/scenarios.ts` — per-preset `soWhat`
+- `packages/engine/src/data/scenarios.ts`: per-preset `soWhat`
   strings (12 scenarios).
-- `specs/0002-lab-authoring-workbench/design.md` — the product
+- `specs/0002-lab-authoring-workbench/design.md`: the product
   thesis sentence the panel answers.
 
 ## rollback

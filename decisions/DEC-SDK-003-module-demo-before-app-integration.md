@@ -53,10 +53,10 @@ compatibility entrypoint, or mobile runtime.
 
 ## alternatives
 
-- Add a new web demo surface - rejected because this is library extraction,
+- Add a new web demo surface: rejected because this is library extraction,
   not a new simulator route.
-- Put the demo only in README snippets - rejected because snippets can drift.
-- Require installed console scripts only - rejected because `python -m` works
+- Put the demo only in README snippets: rejected because snippets can drift.
+- Require installed console scripts only: rejected because `python -m` works
   from a source checkout.
 
 ## rationale

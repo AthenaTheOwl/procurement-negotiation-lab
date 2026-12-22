@@ -1,4 +1,4 @@
-# Reviewer prompt — architecture lens
+# Reviewer prompt: architecture lens
 
 You are reviewing a proposed `specs/0002-design/` artifact for an early-stage repo.
 The repo just left v0 scaffold (`specs/0001-foundation/` is the existing spec). Your

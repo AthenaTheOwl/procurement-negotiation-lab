@@ -73,12 +73,12 @@ advance.
 
 ## alternatives
 
-- Free-form sandbox playground per Level — loses the cause-to-effect
+- Free-form sandbox playground per Level: loses the cause-to-effect
   signal that the learn surface is built to deliver; the sandbox
   surface already covers that role separately.
-- Multi-choice batches — three outcomes in one view collapse three
+- Multi-choice batches: three outcomes in one view collapse three
   causes into one screen and weaken attribution.
-- Branching decision tree — what the negotiate surface does for
+- Branching decision tree: what the negotiate surface does for
   two-party negotiation; adding branching to learn doubles the Level
   count and duplicates the lesson logic.
 
@@ -93,12 +93,12 @@ per round, which is the right grain for a learning sequence.
 
 ## evidence
 
-- `specs/0001-polished-simulator/requirements.md` — R-PLAY-002 names
+- `specs/0001-polished-simulator/requirements.md`: R-PLAY-002 names
   one decision moment per round as the contract.
-- `apps/web/src/primitives/LevelShell.tsx` — the single-prompt,
+- `apps/web/src/primitives/LevelShell.tsx`: the single-prompt,
   single-continue, single-reveal layout.
 - `apps/web/src/surfaces/learn/Level01.tsx`,
-  `apps/web/src/surfaces/learn/Level06.tsx` — Level callsites that
+  `apps/web/src/surfaces/learn/Level06.tsx`: Level callsites that
   honor the shape.
 
 ## rollback

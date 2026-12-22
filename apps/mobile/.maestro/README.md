@@ -1,4 +1,4 @@
-# Maestro flows - apps/mobile
+# Maestro flows: apps/mobile
 
 Maestro drives the Tier 2 native E2E layer for the mobile app. Each `.yaml`
 file in this directory is one flow that runs against a real installed APK on

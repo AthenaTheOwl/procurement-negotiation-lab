@@ -75,12 +75,12 @@ outside the factory roots.
 
 ## alternatives
 
-- Depend on the official MCP Python SDK at runtime — pulls in a
+- Depend on the official MCP Python SDK at runtime: pulls in a
   transport stack the factory does not need on the default install
   path.
-- Expose a generic shell-exec or run-arbitrary-task tool — turns the
+- Expose a generic shell-exec or run-arbitrary-task tool, which turns the
   MCP surface into an RCE surface.
-- Ship a REST/HTTP control plane instead of MCP stdio — drags in a web
+- Ship a REST/HTTP control plane instead of MCP stdio: drags in a web
   framework, an auth model, and a port to defend.
 
 ## rationale
@@ -94,12 +94,12 @@ factory into a shell-exec surface by passing a richer argument.
 
 ## evidence
 
-- `specs/0009-factory-dev-control-plane/requirements.md` — R-FACTORY-001
+- `specs/0009-factory-dev-control-plane/requirements.md`: R-FACTORY-001
   acceptance bullets (no arbitrary shell-command tool, four named
   tools).
-- `scripts/factory/mcp_server.py` — the `_tools()` registry and the
+- `scripts/factory/mcp_server.py`: the `_tools()` registry and the
   `_call_tool` dispatch.
-- `specs/0009-factory-dev-control-plane/research.md` — the security
+- `specs/0009-factory-dev-control-plane/research.md`: the security
   note that frames MCP servers as command-execution surfaces.
 
 ## rollback

@@ -46,13 +46,13 @@ and prevents a known failure mode.
 ## evidence
 
 - `7500aa7 dec: backfill R-FACTORY-* decisions for spec 0009 (5
-  DECs)` — the W21 commit that landed the DECs documenting this
+  DECs)`, the W21 commit that landed the DECs documenting this
   pattern.
 - `decisions/DEC-FACTORY-001-narrow-mcp-stdio-no-shell-tool.md`
-  through `DEC-FACTORY-005` — the decisions that name the pattern.
-- `scripts/factory/worktree.py` — the implementation
+  through `DEC-FACTORY-005`, the decisions that name the pattern.
+- `scripts/factory/worktree.py`: the implementation
   (`create_worktree`, idempotent registration, branch-per-task).
-- `scripts/factory/pipeline.py` — the `_resolve_worktree` callsite
+- `scripts/factory/pipeline.py`: the `_resolve_worktree` callsite
   that uses it on every non-dry-run pipeline call.
 
 ## promotion path

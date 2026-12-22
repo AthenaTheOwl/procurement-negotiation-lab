@@ -64,10 +64,10 @@ Shapes:
 
 ## Spec dependencies
 
-- Spec 0005 — multi-party scenarios make source-graph meaningful;
+- Spec 0005: multi-party scenarios make source-graph meaningful;
   bridges seed multi-party scenarios.
-- Spec 0006 — run reports include provenance.
-- Spec 0007 — scenarioSchema enforces bridge outputs conform.
+- Spec 0006: run reports include provenance.
+- Spec 0007: scenarioSchema enforces bridge outputs conform.
 
 ## Out of scope (future work)
 

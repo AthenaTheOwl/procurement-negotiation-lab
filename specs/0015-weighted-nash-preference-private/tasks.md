@@ -2,9 +2,9 @@
 
 ## W2 (Claude lead, Codex parity reviewer)
 
-- A1: Author DEC-NASH-001 — mechanism choice, quantization parameter,
+- A1: Author DEC-NASH-001: mechanism choice, quantization parameter,
   numerical tolerance.
-- A2: Author DEC-NASH-002 — transcript-exposure derivation for the
+- A2: Author DEC-NASH-002: transcript-exposure derivation for the
   iterative protocol.
 - A3: Implement `src/procurement_lab/engine/privacy.py` and the
   TranscriptExposureReport Pydantic model + JSON Schema mirror.
@@ -41,9 +41,9 @@
 - [ ] C3: Mobile parity for multi-party scenarios so the Expo app does
   not regress against the web app.
 
-## W5 (Claude lead, Codex integration reviewer) — MPC lane
+## W5 (Claude lead, Codex integration reviewer): MPC lane
 
-- D1: Author DEC-MPC-001 — MPC implementation path choice (MP-SPDZ vs
+- D1: Author DEC-MPC-001: MPC implementation path choice (MP-SPDZ vs
   pure-Python BGW for 2-party).
 - D2: Implement
   `src/procurement_lab/algorithms/weighted_nash_mpc.py` per the

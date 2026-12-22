@@ -65,7 +65,7 @@ owner: product
 
 ## decision
 
-The information-mode control offers six ordered modes - private,
+The information-mode control offers six ordered modes: private,
 risk-only, capacity-band, cost-band, forecast-band, and full-oracle -
 and the lab reports both joint welfare and privacy exposure on the
 same scenario instance whenever the mode changes. The privacy column
@@ -77,11 +77,11 @@ disclosure.
 
 ## alternatives
 
-- Welfare only, hide privacy — makes more information look
+- Welfare only, hide privacy: makes more information look
   monotonically better.
-- Privacy in a separate tab — breaks the side-by-side comparison the
+- Privacy in a separate tab: breaks the side-by-side comparison the
   trade-off requires.
-- Continuous privacy-budget slider — implies privacy is one
+- Continuous privacy-budget slider: implies privacy is one
   dimension; the actual disclosure cases are categorical.
 
 ## rationale
@@ -96,13 +96,13 @@ literature does not.
 
 ## evidence
 
-- `specs/0002-lab-authoring-workbench/requirements.md` — R-LAB-009
+- `specs/0002-lab-authoring-workbench/requirements.md`: R-LAB-009
   acceptance bullets (six modes, welfare and privacy on the same
   instance, no full-disclosure recommendation).
-- `packages/engine/src/model/simulation.ts` — the per-mode
+- `packages/engine/src/model/simulation.ts`: the per-mode
   disclosure table and the welfare computation.
-- `docs/information-value.md` — the value-of-information reference.
-- `packages/engine/src/data/glossary.ts` — the mode-name strings the
+- `docs/information-value.md`: the value-of-information reference.
+- `packages/engine/src/data/glossary.ts`: the mode-name strings the
   lab reads aloud.
 
 ## rollback
