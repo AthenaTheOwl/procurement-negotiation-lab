@@ -1,5 +1,13 @@
 # procurement-negotiation-lab
 
+<!-- night-shift -->
+[![Modeller. The extra 50](night-shift.png)](https://athena-site-six.vercel.app/labs/?q=procurement-negotiation-lab)
+
+A higher fee can earn you less. [Check the terms](https://github.com/AthenaTheOwl/procurement-negotiation-lab/blob/8a9e0fe83b230655d85b1b1ba2d611eaa179f3ad/scenarios/06-minimum-volume.json) · [Project map](https://athena-site-six.vercel.app/labs/?q=procurement-negotiation-lab)
+
+<sub>Night Shift by Vignesh Gopalakrishnan · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Barlow Semi Condensed](https://github.com/google/fonts/tree/main/ofl/barlowsemicondensed) (OFL 1.1) · [Credits](night-shift.json)</sub>
+<!-- /night-shift -->
+
 Two parties agree to a substrate order. The deal is worth $35,000 if they coordinate. One of the standard ways to split the work (averaging everyone's guess until it settles) never settles, and the table walks away with $28,825. The other $6,175 is real, and nobody took it home. This is a sandbox for watching that gap open and close.
 
 ## What it does
