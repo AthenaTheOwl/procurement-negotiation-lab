@@ -1,4 +1,9 @@
 {
+  "git": {
+    "deploymentEnabled": {
+      "night-shift/procurement-negotiation-lab": false
+    }
+  },
   "buildCommand": "npm run build --workspace=@lab/web",
   "outputDirectory": "apps/web/dist",
   "framework": "vite",

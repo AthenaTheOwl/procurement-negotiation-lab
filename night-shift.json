@@ -1,0 +1,54 @@
+{
+  "id": "procurement-negotiation-lab",
+  "kind": "social",
+  "file": "night-shift.png",
+  "origin": "made",
+  "tool": "Blender Cycles / Pillow",
+  "version": "5.3.1 / 13.0.0",
+  "script": "packages/night-shift/social.py",
+  "seed": 1731,
+  "upstream_url": null,
+  "licence": "CC BY 4.0",
+  "checked_on": "2027-01-01",
+  "sha256": "721182cabeb5c1b1bb3907e9f00c24bd97be861ea34f830b127b163c97e9a411",
+  "bytes": 128129,
+  "derived_from": [
+    {
+      "path": "packages/night-shift/tokens.css",
+      "sha256": "0b33eff49701d6b51412958323cb3548f4d5ee441413c6591c744d084f136053"
+    },
+    {
+      "path": "packages/night-shift/social.py",
+      "sha256": "71e30e7d275fed6d089b266a06e6e8ec439032078d442e814fe0fcce7180c5ae"
+    },
+    {
+      "path": "packages/night-shift/cards.mjs",
+      "sha256": "d0ac2f516f8a1c4c86f2ec071895d16681d9eeb07b7b717df7223006635fe715"
+    },
+    {
+      "path": "src/play/extra-50/case.ts",
+      "sha256": "d2a34b47691050a632f037c53d61c2adcafe035b7947c65279c58ea2901aa240"
+    },
+    {
+      "path": "public/play/extra-50/media/load.webp",
+      "sha256": "b6dbb0b4a2b00596c5568221f59b152701f71e12ab970ec7365fdd1547e6bd35"
+    },
+    {
+      "path": "scripts/play/extra-50/faces/BarlowSemiCondensed-Bold.ttf",
+      "sha256": "5bd6757e459a110da81b44532f0f43058e2dab2401688abca84f2fdbde193cbb"
+    }
+  ],
+  "card": {
+    "name": "procurement-negotiation-lab",
+    "role": "Modeller",
+    "claim": "A higher fee can earn you less.",
+    "source": "https://github.com/AthenaTheOwl/procurement-negotiation-lab/blob/8a9e0fe83b230655d85b1b1ba2d611eaa179f3ad/scenarios/06-minimum-volume.json",
+    "link": "Check the terms",
+    "scene": "load",
+    "lines": [
+      "The extra 50"
+    ],
+    "playable": true,
+    "map": "https://athena-site-six.vercel.app/labs/?q=procurement-negotiation-lab"
+  }
+}
